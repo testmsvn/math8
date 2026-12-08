@@ -1,0 +1,368 @@
+[
+  {
+    "index": 0,
+    "tag": "table",
+    "text": "UBND THÀNH PHỐ CHÍ LINH PHÒNG GIÁO DỤC VÀ ĐÀO TẠO -------------------- (Đề kiểm tra có 02 trang) KIỂM TRA HỌC KÌ II NĂM HỌC 2023 - 2024 MÔN: TOÁN 8 Thời gian làm bài: 90 phút (không kể thời gian phát đề)",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "Phần I. TRẮC NGHIỆM (3,0 điểm).",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "Câu 1: Biểu thức nào không phải là phân thức đại số?",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "A . B. C. D .",
+    "images": 4
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "Câu 2: Điều kiện xác định của phân thức là:",
+    "images": 1
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "A. ; B. ; C. D.",
+    "images": 4
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "Câu 3: Phân thức bằng phân thức nào sau đây?",
+    "images": 1
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "Câu 4: Giá trị của phân thức tại là",
+    "images": 2
+  },
+  {
+    "index": 9,
+    "tag": "table",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "Câu 5: Quãng đường đi được S (km) của một ô tô chuyển động với vận tốc với thời gian t (giờ), được cho bởi công thức:",
+    "images": 1
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "A K y x 1 2 1 2 O -1 -2 -1 -2 . B. C. D.",
+    "images": 5
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "Câu 6: Trong hình vẽ bên, tọa độ của điểm K là :",
+    "images": 0
+  },
+  {
+    "index": 13,
+    "tag": "table",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "Câu 7: Hình chóp tam giác đều có bao nhiêu mặt bên ?",
+    "images": 0
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "A. 3. B. 4. C. 5. D. 6.",
+    "images": 0
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 8: Đáy của hình chóp tứ giác đều là:",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "A. Hình vuông B. Hình chữ nhật C. Hình bình hành D. Hình thoi",
+    "images": 0
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "Câu 9: Cho tam giác DEF vuông tại D có DE= 3cm, DF= 4cm. Độ dài cạnh EF là",
+    "images": 0
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "A. 2cm B. 3cm C. 5cm D. 8cm",
+    "images": 0
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "Câu 10: Trong các hình sau, hình nào có hai hình đồng dạng?",
+    "images": 0
+  },
+  {
+    "index": 21,
+    "tag": "table",
+    "text": "A B C D",
+    "images": 7
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "Sử dụng dữ kiện sau để trả lời câu 11, 12.",
+    "images": 0
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "Một chiếc hộp kín đựng một số viên bi màu đỏ, màu trắng, màu xanh, màu vàng có cùng kích thước. Trong một trò chơi, người chơi lấy ngẫu nhiên một viên bi, ghi lại màu rồi trả lại bi vào hộp. Bình thực hiện trò chơi thu được kết quả và ghi lại ở bảng sau:",
+    "images": 0
+  },
+  {
+    "index": 24,
+    "tag": "table",
+    "text": "Màu Xanh Đỏ Trắng Vàng Số lần 9 6 20 15",
+    "images": 0
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "Câu 11: Xác suất lớn nhất có thể lấy được viên bi màu gì?",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "A. Màu đỏ B. Màu xanh C. Màu trắng D. Màu vàng",
+    "images": 0
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "Câu 12: Xác suất để lấy được viên bi màu đỏ là:",
+    "images": 0
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "Phần II. TỰ LUẬN (7,0 điểm).",
+    "images": 0
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "Câu 13 (1,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "Rút gọn",
+    "images": 1
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "Giải bài toán bằng cách lập phương trình :",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "Một người đi xe máy từ A đến B với vận tốc . Lúc về, cũng trên quãng đường đó xe máy đi với vận tốc nên thời gian về nhiều hơn thời gian đi là 45 phút. Tính độ dài quãng đường AB.",
+    "images": 2
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "Câu 14 (1,5 điểm): Cho hàm số có đồ thị là ( d )",
+    "images": 1
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "Xác định hệ số góc của đường thẳng (d) và cho biết đường thẳng (d) tạo với trục Ox một góc nhọn hay một góc tù?",
+    "images": 0
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "Tính giá trị của hàm số trên khi",
+    "images": 1
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "Tìm giá trị của m để đồ thị hàm số ( d’ ) (với ) song song với đường thẳng (d).",
+    "images": 2
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "Câu 15 (1,0 điểm) :",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "a) Tính diện tích xung quanh của một hình chóp tam giác đều, biết cạnh đáy bằng 3cm và trung đoạn bằng 6cm .",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "b) Tính thể tích của một hình chóp tứ giác đều, biết chiều cao bằng 12cm và cạnh đáy bằng 6cm.",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "Câu 16 (1,0 điểm): Cho vuông tại . Kẻ đường cao , phân giác . Gọi I là giao điểm của AH và BD . Chứng minh: .",
+    "images": 7
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "Câu 17 (1,0 điểm):",
+    "images": 0
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "Một hộp có thẻ cùng loại, mỗi thẻ được ghi một trong các số hai thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một thẻ trong hộp. Tính xác suất của mỗi biến cố sau:",
+    "images": 2
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "A: “Số xuất hiện trên thẻ được rút ra là số chia hết cho 5”.",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "B: “Số xuất hiện trên thẻ được rút ra là số có một chữ số” .",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "Câu 18 (1,0 điểm):",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "Một hãng hàng không quy định phạt hành lý kí gửi vượt quá quy định miễn phí ( hành lý quá cước). Cứ vượt quá x kg hành lý thì hành khách phải trả tiền phạt y USD theo công thức liên hệ giữa y và x là . Tính khối lượng hành lý quá cước nếu khoản tiền phạt tại sân bay là VNĐ. Biết tỉ giá giữa VNĐ và USD là 1 USD = VNĐ.",
+    "images": 3
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "---------------------Hết---------------------",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "table",
+    "text": "UBND THÀNH PHỐ CHÍ LINH PHÒNG GIÁO DỤC VÀ ĐÀO TẠO -------------------- HƯỚNG DẪN CHẤM KIỂM TRA HỌC KÌ II NĂM HỌC 2023 - 2024 MÔN: TOÁN 8 Hướng dẫn chấm gồm 02 trang",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "Phần I. TRẮC NGHIỆM (3,0 điểm). Mỗi phương án chọn đúng được 0,25 điểm.",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đáp án C A D C C D A A C B C C",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "Phần II . TỰ LUẬN (7 ,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "table",
+    "text": "Câu Ý Đáp án Điểm 13 a 0,5 b Gọi độ dài quãng đường AB là x(km), x > 0 Thời gian người đó đi từ A đến B là: (h) Thời gian người đó đi từ B về A là: (h) Vì thời gian về nhiều hơn thời gian đi 45 phút = (h) nên ta có phương trình: (thoả mãn ĐK) Vậy chiều dài của đoạn đường AB dài 90 km 0,25 0,25 0,25 0,25 14 a Hệ số góc của đường thẳng (d) là: 1 Đường thẳng (d) tạo với trục Ox một góc nhọn. 0,25 0,25 b Thay vào hàm số ta được: Vậy thì y = 2. 0,25 0,25 c Để ( d ) // ( d’ ) thì và (t/m) Vậy m = 1 thì ( d ) // ( d’ ) 0,25 0,25 15 a Nửa chu vi đáy là: (cm) Diện tích xung quanh của hình chóp tam giác đều là: . 0,25 0,25 b Diện tích đáy là: 6 2 =36 (cm 2 ) Thể tích của hình chóp tứ giác đều là : . 0,25 0,25 16 0,25 Xét và có: (BD là phân giác) (g.g) 0,25 0,25 0,25 17 Có 6 kết quả thuận lợi cho biến cố A: “ Số xuất hiện trên thẻ được rút ra là số chia hết cho 5” l à : 5; 10; 15; 20; 25; 30 Xác suất của biến cố A là 0,25 0,25 Có 9 kết quả thuận lợi cho biến cố B: “ Số xuất hiện trên thẻ được rút ra là số có một chữ số” là 1; 2; 3; ….; 8; 9. Xác suất của biến cố B là 0,25 0,25 18 Đổi VNĐ = USD 0,25 Thay vào công thức ta được: 0,25 0,25 Vậy khối lượng hành lý quá cước là 17,5 kg 0,25",
+    "images": 32
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "Ghi chú: Phần tự luận nếu học sinh làm theo cách khác đúng cho điểm tối đa",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "---------------------Hết---------------------",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

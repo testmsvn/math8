@@ -1,0 +1,422 @@
+[
+  {
+    "index": 0,
+    "tag": "table",
+    "text": "UBND QUẬN LÊ CHÂN T RƯỜNG THCS HOÀNG DIỆU (Đề gồm 02 trang) ĐỀ KIỂM TRA CUỐI HỌC KÌ II – NĂM HỌC 2023 – 2024 MÔN: TOÁN 8 Thời gian làm bài: 90 phút (không kể thời gian giao đề)",
+    "images": 1
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "I. TRẮC NGHIỆM (3 điểm)",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "* Hãy viết chữ cái đứng trước câu trả lời đúng vào bài làm của em.",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "Câu 1. Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "Câu 2. Phương trình có hệ số a, b là:",
+    "images": 1
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "A. a = -2, b = 1 B. a = -2, b = -1 C. a = 2, b = 1 D. a = 2, b = -1",
+    "images": 0
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "Câu 3. Tập nghiệm của phương trình 3x – 9 = 0 là :",
+    "images": 0
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "A. S = {0} B. S ={3} C. S = {-3;0} D. S = {–3}",
+    "images": 0
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "Câu 4. Trong bảng nào sau đây thì đại lượng y không là hàm số của đại lượng x?",
+    "images": 0
+  },
+  {
+    "index": 11,
+    "tag": "table",
+    "text": "A. x - 2 - 1 0 1 2 y 5 5 5 5 5 B. x - 2 - 1 0 1 2 y 5 4 3 2 1 C. x - 2 - 1 0 -1 2 y 5 4 3 2 1 D. x - 2 - 1 0 1 2 y 1 2 3 4 5",
+    "images": 0
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "Câu 5. Cho hàm số y = f(x) = 5x + 1. Khi đó, f(-1) là:",
+    "images": 0
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "A. 6 B. -6 C. -4 D. 4",
+    "images": 0
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "Câu 6. Tọa độ của điểm M nằm trên trục tung và có tung độ bằng 2 là",
+    "images": 0
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "A. M(0; 2) B. M(2; 0) C. M(2; 2) D. M(2; -2)",
+    "images": 0
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 7. Trong các hàm số sau đây hàm số nào là hàm số bậc nhất?",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "A. y = 2x + 1 B. y = 0x + 5 C. y = mx - 1 D. y = x 2",
+    "images": 0
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "Câu 8. Đường thẳng y = 2x – 3 và đường thẳng y = (m – 1)x + 4 cắt nhau khi nào?",
+    "images": 0
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "A. m = 3 B. m ≠ 3 C. m = 1 D. m ≠ 1",
+    "images": 0
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "Câu 9. Hình chóp tam giác đều có mấy mặt bên?",
+    "images": 0
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "A. 5 B. 4 C. 3 D. 1",
+    "images": 0
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "Câu 10. Hình chóp tứ giác đều có mặt bên là hình gì?",
+    "images": 0
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "A. Hình chữ nhật B. Tam giác cân C. Tam giác đều D. Hình vuông",
+    "images": 0
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "Câu 11. Thể tích của hình chóp là",
+    "images": 0
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "A. tích nửa chu vi đáy và đường cao của hình chóp",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "B. tích nửa chu vi đáy và trung đoạn",
+    "images": 0
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "C. một phần ba tích diện tích đáy và chiều cao",
+    "images": 0
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "D. một phần ba tích diện tích đáy và trung đoạn",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "Câu 12. Một hộp đựng 15 chiếc bút gồm 5 bút đỏ, 1 bút xanh, 6 bút tím và 3 bút đen. Bạn An lấy ngẫu nhiên 1 chiếc bút trong hộp. Biến cố: ”An lấy được chiếc bút màu xanh” là biến cố:",
+    "images": 0
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "A. không thể xảy ra B. Chắc chắn xảy ra",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "C. có 1 kết quả thuận lợi D. Có 5 kết quả thuận lợi",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "Câu 13. Gieo một con xúc xắc cân đối đồng chất. Gọi A là biến cố “Gieo được mặt có số chấm là số lẻ”. Xác suất của biến cố A bằng:",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "Câu 14. Hà rút ngẫu nhiên một lá từ bộ bài 52 lá. Sau khi rút ngẫu nhiên 40 lần, Hà thấy có 9 lần rút được lá cơ, 12 lần rút được lá rô, 8 lần rút được lá tép. Tính xác suất thực nghiệm của biến cố “Rút được lá cơ”",
+    "images": 0
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "Câu 15. Ở một trang trại nuôi gà, người ta nhận thấy xác suất một quả trứng gà có cân nặng trên 42g là 0,4. Hãy ước lượng xem trong một lô 2000 quả trứng gà của trang trại có khoảng bao nhiêu quả trứng có cân nặng 42g.",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "A. 80 B. 48 C. 800 D. 105",
+    "images": 0
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "II. TỰ LUẬN (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "Bài 1 (1,5 điểm): Giải các phương trình sau:",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "a) 5x – 4 = 3 + 2x b) 7x – (2x + 3) = 5(x – 2) c)",
+    "images": 1
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "Bài 2 (1,5 điểm) : Giải bài toán bằng cách lập phương trình:",
+    "images": 0
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "Một đội thợ mỏ lập kế hoạch khai thác than, theo đó mỗi ngày phải khai thác được 50 tấn than. Khi thực hiện, mỗi ngày đội khai thác được 57 tấn than. Do đó, đội đã hoàn thành kế hoạch trước 1 ngày và còn vượt mức 13 tấn than. Hỏi theo kế hoạch, đội phải khai thác bao nhiêu tấn than?",
+    "images": 0
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "Bài 3 (1,5 điểm):",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "3.1 (0,75 điểm). Tìm hàm số bậc nhất có đồ thị là đường thẳng song song với đường thẳng y = -3x + 1 và đi qua điểm (2 ; 6).",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "3.2 (0,75 điểm). Giá cước điện thoại cố định của một hãng viễn thông bao gồm cước thuê bao là 22 000 đồng/tháng và cước gọi là 800 đồng/phút.",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "a) Lập công thức tính số tiền cước điện thoại y (đồng) phải trả trong tháng khi gọi x (phút).",
+    "images": 0
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "b) Tính số tiền cước điện thoại phải trả khi gọi 75 phút.",
+    "images": 1
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "Bài 4 (1,0 điểm): Mái của một chòi trên bãi biển có hình dạng chóp tứ giác đều có cạnh đáy dài 1,5 m; trung đoạn dài 1,2 m. Tính diện tích vải bạt cần dùng để phủ mái chòi, biết rằng người ta phủ mái bằng hai lớp vải bạt (không tính phần viền xung quanh).",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "Bài 5 (1,5 điểm):",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "5.1 (1,0 điểm). Một túi đựng 27 viên bi giống hệt nhau, chỉ khác màu, trong đó có 2 viên bi màu xanh, 6 viên bi màu đỏ, 7 viên bi màu vàng, 9 viên bi màu tím, 3 viên bi màu nâu. Lấy ngẫu nhiên một viên bi trong túi.",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "a) Có bao nhiêu kết quả thuận lợi cho biến cố : “Lấy được viên bi màu đỏ”?",
+    "images": 1
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "b) Tính xác suất biến cố : “Lấy được viên bi màu đỏ”",
+    "images": 1
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "5.2 (0,5 điểm). Một lô hàng gồm 10 sản phẩm loại A và 7 sản phẩm loại B. Lấy ngẫu nhiên 2 sản phẩm. Tính xác suất của biến cố “2 sản phẩm lấy ra có ít nhất một sản phẩm loại B”.",
+    "images": 0
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "******************** Hết ********************",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "table",
+    "text": "UBND QUẬN LÊ CHÂN T RƯỜNG THCS HOÀNG DIỆU HƯỚNG DẪN CHẤM ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2023 - 2024 MÔN: TOÁN 8",
+    "images": 1
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "I. TRẮC NGHIỆM ( 3 điểm)",
+    "images": 0
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "Mỗi câu chọn đúng được 0,2 điểm.",
+    "images": 0
+  },
+  {
+    "index": 62,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 Đáp án D A B C C A A B C B C D A B C",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 64,
+    "tag": "p",
+    "text": "II. TỰ LUẬN (7 điểm)",
+    "images": 0
+  },
+  {
+    "index": 65,
+    "tag": "table",
+    "text": "Bài Đáp án Điểm Bài 1 (1,5 điểm) a) 5x – 4 = 3 + 2x 3x = 7 0,25 x = Vậy phương trình có nghiệm là x = 0,25 b) 7x – (2x + 3) = 5(x – 2) 7x – 2x – 3 = 5x – 10 0,25 0x = -7 (vô lý) Vậy phương trình vô nghiệm. 0,25 c) 20x + 8x – 4 = 60 + 15 – 5x 0,25 33x = 79 x = Vậy phương trình có nghiệm là x = 0,25 Bài 2 (1,5 điểm) Gọi khối lượng than phải khai thác theo kế hoạch là x (tấn) (x > 0) 0,25 Thời gian phải làm theo kế hoạch là: (ngày). Khối lượng than thực tế đội đã khai thác được là: x + 13 (tấn) Thời gian đội thực tế đã làm là: (ngày). Theo bài ra ta có phương trình: - = 1 0,5 Giải phương trình, tìm được: x = 500 (TMĐK) 0,5 Vậy theo kế hoạch, đội phải khai thác 500 tấn than. 0,25 Bài 3 (1,5 điểm) 3.1 (0,75 điểm) + Gọi hàm số bậc nhất cần tìm có dạng y = ax + b (a  0) (d) + Vì (d) song song với đường thẳng y = -3x + 1 nên a = -3 và b  1 0,25 + Vì đồ thị hàm số đi qua điểm (2 ; 6) nên ta có: 6 = -3.2 + b b = 12 (TMĐK) 0,25 + Vậy đồ thị hàm số cần tìm là y = -3x + 12 0,25 3.2 (0,75 điểm) a) C ông thức tính số tiền cước điện thoại y (đồng) phải trả trong tháng khi gọi x (phút) là: y = 22 000 + 800x (đồng) 0,25 b) Thay x = 75 vào công thức y = 22 000 + 800x, ta có: y = 22 000 + 800.75 = 82 000 (đồng) 0,25 Vậy số tiền cước điện thoại phải trả khi gọi 75 phút là 82 000 đồng. 0,25 Bài 4 (1,0 điểm) Ta có trung đoạn , cạnh đáy . Diện tích xung quanh của hình chóp là: 0,5 Diện tích vải bạt cần dùng để phủ mái là: 3,6 . 2 = 7,2 (m 2 ) Vậy diện tích vải bạt cần may là 7,2 m 2 . 0,5 Bài 5 (1,5 điểm) ( 1,0 điểm). a) Túi có 6 viên bi đỏ. Vậy có 6 kết quả thuận lợi cho biến cố . 0,5 b) Vì trong túi có 27 viên bi nên có 27 kết quả có thể xảy ra. Do 27 viên kẹo giống hệt nhau nên 27 kết quả có thể này là đồng khả năng. Do đó, xác suất của biến cố là 0,5 5.2 (0,5 điểm). + Lấy ngẫu nhiên 2 sản phẩm trong số 17 sản phẩm ta có: (cách) + Có cách chọn chỉ lấy ra 2 sản phẩm loại A. 0,25 + Số kết quả thuận lợi của biến cố: “2 sản phẩm lấy ra có ít nhất một sản phẩm loại B” là 136 – 45 = 91 Vậy xác suất của biến cố “2 sản phẩm lấy ra có ít nhất một sản phẩm loại là: 0,25",
+    "images": 19
+  },
+  {
+    "index": 66,
+    "tag": "p",
+    "text": "Chú ý: Trên đây chỉ trình bày được một cách giải, nếu HS làm theo cách khác mà đúng thì cho điểm tối đa ứng với điểm của câu đó trong biểu điểm.",
+    "images": 0
+  },
+  {
+    "index": 67,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 68,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 69,
+    "tag": "p",
+    "text": "5",
+    "images": 0
+  }
+]

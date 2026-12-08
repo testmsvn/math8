@@ -1,0 +1,518 @@
+[
+  {
+    "index": 0,
+    "tag": "p",
+    "text": "5",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "table",
+    "text": "UBND THỊ XÃ KINH MÔN PHÒNG GIÁO DỤC VÀ ĐÀO TẠO ĐỀ CHÍNH THỨC ĐỀ KIỂM TRA ĐÁNH GIÁ CUỐI HỌC KỲ I I NĂM HỌC 202 3 - 202 4 MÔN: TOÁN – LỚP 8 Thời gian làm bài: 90 phút (không kể thời gian giao đề) (Đề gồm 03 trang)",
+    "images": 2
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "PHẦN I. TRẮC NGHIỆM (3,0 đ iểm ) :",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "Chọn chữ cái đứng trước phương án trả lời đúng và ghi vào bài kiểm tra",
+    "images": 0
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "Câu 1. Phương trình nào sau đây là phương trình bậc nhất một ẩn ?",
+    "images": 0
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "0x + 5 = 0 B . 2x 2 – 3 = 0 C. D . 2x + 1 = 0",
+    "images": 1
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "Câu 2 . Phương trình 2x + 2 = 0 có nghiệm là?",
+    "images": 0
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "-2 B. -1 C. -3 D . -4",
+    "images": 0
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "Câu 3. Hàm số nào sau đây là hàm số bậc nhất",
+    "images": 0
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "A. y = 5x 2 B. y = 0x + 3 C. y = x - 2 D . y = 0",
+    "images": 0
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "Câu 4: Trong hình vẽ bên, tọa độ của điểm K là :",
+    "images": 0
+  },
+  {
+    "index": 13,
+    "tag": "table",
+    "text": "K(-1; 2) K(2; -1) K(-1; 0) K(0; 2)",
+    "images": 1
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "Câu 5: Gieo ngẫu nhiên một con xúc xắc. Xác suất để mặt chấm lẻ xuất hiện là:",
+    "images": 0
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "A. 0,2. B. 0,3. C. 0,4. D. 0,5.",
+    "images": 0
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 6: Một hộp có 2 quả bóng xanh, 3 quả bóng đỏ, 4 quả bóng vàng. Các quả bóng có kích thước và khối lượng như nhau. Bạn Linh lấy ngẫu nhiên một quả bóng. Xác suất của biến cố: “Lấy được quả bóng đỏ” là:",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "table",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "Câu 7: Một chiếc thùng kín đựng một số quả bóng màu đỏ, màu xanh, màu tím, màu vàng có cùng kích thước. Trong một trò chơi, người chơi lấy ngẫu nhiên một quả bóng, ghi lại màu rồi trả lại bóng vào thùng. An thực hiện trò chơi được kết quả được ghi lại ở bảng sau:",
+    "images": 0
+  },
+  {
+    "index": 19,
+    "tag": "table",
+    "text": "Màu Xanh Đỏ Tím Vàng Số lần 10 6 20 14",
+    "images": 0
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "Xác suất lớn nhất là ta có thể lấy được quả bóng màu gì?",
+    "images": 0
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "A. màu đỏ B . màu xanh C . màu tím D. màu vàng",
+    "images": 0
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "Câu 8: Trong trò chơi tung đồng xu, xác suất của biến cố “Mặt xuất hiện của đồng xu là mặt ngửa” bằng",
+    "images": 0
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "A . B . C . D .",
+    "images": 4
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "Câu 9: Đáy của hình chóp tứ giác đều là :",
+    "images": 0
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "A. Hình bình hành B. Hình thoi C. Hình chữ nhật D . Hình vuông",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "Câu 10: Hình chóp tam giác đều có mặt bên là hình gì?",
+    "images": 0
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "A. Tam giác cân B. Tam giác vuông C. Tam giác vuông cân D. Đáp án khác",
+    "images": 0
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "Câu 11: Hình chóp tam giác đều có bao nhiêu mặt ?",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "A. 3 B. 4 C. 5 D. 6",
+    "images": 0
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "Câu 12: Một hình chóp tứ giác đều có chiều cao bằng 3cm , trung đoạn bằng 5cm . Đ ộ",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "dài cạnh đáy của hình chóp là :",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "A. 1 cm B. 2cm C. 4cm D. 8cm",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "PHẦN I I. TỰ LUẬN (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "Câu 13. (1, 0 điểm) Giải phương trình",
+    "images": 0
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "a) 5(3x + 2) = 4x + 11; b)",
+    "images": 1
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "Câu 14. (1, 0 điểm) Cho đường thẳng (d): y = (m + 4)x – m + 6 (m là tham số). Tìm m để đường thẳng (d):",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "a) Đi qua điểm A (–1; 2).",
+    "images": 0
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "b) Song song với đường thẳng (d ) có phương trình y = –2x + 3.",
+    "images": 1
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "Câu 15. ( 1 ,0 điểm ) Giải bài toán bằng cách lập phương trình:",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "Hai xe khởi hành cùng một lúc từ hai địa điểm A và B cách nhau 210 km và sau 3 giờ thì chúng gặp nhau. Tính vận tốc của mỗi xe , biết rằng xe đi từ A có vận tốc lớn hơn xe đi từ B 10 km/h.",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "Câu 16. (3,0 điểm )",
+    "images": 0
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "1 F E D B C A 80m 4m 7m ) Một cột đèn cao 7m có bóng trên mặt đất dài 4m. Gần đấy có một tòa nhà cao tầng có bóng trên mặt đất là 80m (như hình vẽ). Em hãy cho biết tòa nhà có bao nhiêu tầng biết rằng mỗi tầng cao 3,5m.",
+    "images": 1
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "2) Cho tam giác vuông tại , đường cao .",
+    "images": 3
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "a) Chứng minh rằng tam giác đồng dạng với tam giác .",
+    "images": 2
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "b) Qua kẻ đường thẳng vuông góc với . Gọi là trung điểm của . Đường thẳng qua vuông góc với cắt đường thẳng tại và cắt tại . Chứng minh rằng: và đi qua trung điểm của .",
+    "images": 14
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "Câu 17. (1,0 điểm) Tìm giá trị lớn nhất của biểu thức",
+    "images": 1
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "------------------------ Hết----------------------",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 62,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 64,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 65,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 66,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 67,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 68,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 69,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 70,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 71,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 72,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 73,
+    "tag": "table",
+    "text": "UBND THỊ XÃ KINH MÔN PHÒNG GIÁO DỤC VÀ ĐÀO TẠO HƯỚNG DẪN CHẤM KIỂM TRA CUỐI KỲ II NĂM HỌC: 2023 – 2024 Môn: TOÁN 8 (HDC gồm 03 trang)",
+    "images": 1
+  },
+  {
+    "index": 74,
+    "tag": "p",
+    "text": "PHẦN I. TRẮC NGHIỆM: Mỗi ý đúng 0,25 điểm",
+    "images": 0
+  },
+  {
+    "index": 75,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đ.án D B C A D B C B D A B D",
+    "images": 0
+  },
+  {
+    "index": 76,
+    "tag": "p",
+    "text": "PHẦN II. TỰ LUẬN",
+    "images": 0
+  },
+  {
+    "index": 77,
+    "tag": "table",
+    "text": "Câu Ý Nội dung Điểm 13 a 5(3x + 2) = 4x + 11  15x + 10 = 4x + 11  15x – 4x = 11 – 10  11x = 1 x = Vậy phương trình có tập nghiệm S = 0,25 0,25 b Vậy phương trình có tập nghiệm S = 0,25 0,25 14 a Đường thẳng (d) qua điểm A (–1; 2) nên t hay x = – 1; y = 2 vào y = (m + 4)x – m + 6 ta có : 2 = (m + 4).( – 1) – m + 6 2 = – m – 4 – m + 6 2 = –2 m + 2 m = 0 Vậy m = 0 0,25 0,25 b Ta có (d) // (d ) m = – 6 Vậy m = – 6 thì (d) // (d ) 0,25 0,25 15 Gọi x (km/h) là vận tốc xe đi từ A ( x >10 ). Vận tốc xe đi từ B : x – 10 (km/h) Quãng đường xe đi từ A đi được : 3x ( km ) Quãng đường xe đi từ B đi được : 3(x –10) ( km ) Sau 3 giờ hai xe gặp nhau nên ta có phương trình: 3x + 3(x – 10 ) = 210 6x = 240 x = 40 (TMĐK) Vậy vận tốc xe đi từ A : 40 km/h, vận tốc xe đi từ A : 30 km/h 0,25 0,25 0,25 0,25 16 1 Tòa nhà cao 140m. Số tầng tòa nhà là: 140: 3,5 = 40 (tầng) 0,25 0,25 0,25 0,25 2 Vẽ hình, ghi GT-KL đúng (Vẽ hình sai không chấm bài) 0,25 2.a Chứng minh được 0,5 2.b Xét có Mà Do đó hay Xét và có: (chứng minh trên); Khi đó (1) Ta có Xét có là trung điểm của ; nên là trung điểm của . Do đó (2) Từ (1) và (2) suy ra 0,25 0,25 0,25 Gọi là giao điểm của và ; là giao điểm của và Xét có là trung điểm của ; nên là trung điểm của do đó (3) Ta có  CFA  CKE(g.g) (4) Ta có  CHF  CBK(g.g) (5) Từ (4) và (5) suy ra (6) Từ (3) và (6) suy ra hay là trung điểm của . 0,25 0,25 17 Do nên Vậy 0,25 0,25 0,25 0,25",
+    "images": 65
+  },
+  {
+    "index": 78,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 79,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 80,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 81,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 82,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 83,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 84,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 85,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

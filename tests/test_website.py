@@ -10,7 +10,7 @@ with sync_playwright() as p:
  page.on('pageerror',lambda e:errors.append(str(e)))
  page.on('request',lambda r:network.append(r.url) if r.url.startswith(('http:','https:')) else None)
  page.goto(URL);expect(page.locator('#exam-count')).to_have_text('28 đề / mã đề')
- assert page.evaluate('BANK.questions.length')==372
+ assert page.evaluate('BANK.questions.filter(q=>(q.term||1)===1).length')==372
  assert page.evaluate('BANK.questions.every(q=>q.assets.every(a=>ASSETS[a.path]) && q.explanation.images.every(p=>ASSETS[p]))')
  page.screenshot(path=str(R/'deliverables/website-desktop.png'),full_page=True)
  page.locator('#start').click();expect(page.locator('#student-error')).to_be_visible()
@@ -49,7 +49,7 @@ with sync_playwright() as p:
  results.append('Điện thoại 390px: không tràn ngang, điều hướng và điền khuyết hoạt động')
  # Run every exam's question rendering, including tables, differing option layouts and formulas.
  count=page.evaluate('''()=>{let n=0;for(const e of BANK.exams){session.examId=e.id;session.ids=[...e.question_ids];session.answers={};session.flags={};session.current=0;session.deadline=Date.now()+60000;session.status='active';renderWork();for(let i=0;i<e.question_ids.length;i++){session.current=i;renderQuestion();n++}}return n}''')
- assert count==372;results.append('Render toàn bộ 372 câu/bài của 28 đề, không lỗi JavaScript')
+ assert count==page.evaluate('BANK.questions.length');results.append('Render toàn bộ câu/bài của hai học kì, không lỗi JavaScript')
  assert not network,network;assert not errors,errors
  results.append('Không có yêu cầu mạng; chạy trực tiếp qua file:// với mạng bị tắt')
  context.close()

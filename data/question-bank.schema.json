@@ -123,7 +123,7 @@
           },
           "source_pages": {
             "type": "array",
-            "minItems": 1,
+            "minItems": 0,
             "items": {
               "type": "integer",
               "minimum": 1
@@ -131,7 +131,7 @@
           },
           "assets": {
             "type": "array",
-            "minItems": 1
+            "minItems": 0
           },
           "review": {
             "type": "object",
@@ -176,6 +176,47 @@
               "properties": {
                 "auto_gradable": {
                   "const": false
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "content_format": {
+                  "const": "word_html"
+                }
+              },
+              "required": [
+                "content_format"
+              ]
+            },
+            "then": {
+              "required": [
+                "content_html",
+                "inline_assets",
+                "source_locator"
+              ],
+              "properties": {
+                "content_html": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "inline_assets": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "source_pages": {
+                  "minItems": 1
+                },
+                "assets": {
+                  "minItems": 1
                 }
               }
             }

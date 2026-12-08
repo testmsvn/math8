@@ -1,0 +1,770 @@
+[
+  {
+    "index": 0,
+    "tag": "table",
+    "text": "UBND XÃ NHÂN CƠ TRƯỜNG THCS NGUYỄN CÔNG TRỨ -------------------- (Đề thi có 03 trang) ĐỀ KIỂM TRA CUỐI HỌC KÌ II NĂM HỌC 2025 - 2026 MÔN: TOÁN 8 Thời gian làm bài: 90 phút (không kể thời gian phát đề)",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "table",
+    "text": "Họ và tên: ............................................................ Số báo danh: ....... Mã đề 101",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "A. TRẮC NGHIỆM (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "Phần 1. (3,0 điểm) Câu trắc nghiệm nhiều phương án lựa chọn",
+    "images": 0
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "Trong mỗi câu hỏi từ câu 1 đến câu 12, hãy viết chữ cái in hoa đứng trước phương án đúng duy nhất vào bài làm.",
+    "images": 0
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "Câu 1. Mặt đáy của hình chóp tứ giác đều là:",
+    "images": 1
+  },
+  {
+    "index": 8,
+    "tag": "table",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "Câu 2. Giá trị là nghiệm của phương trình nào trong các phương trình sau?",
+    "images": 1
+  },
+  {
+    "index": 10,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "Câu 3. Vế trái của phương trình là:",
+    "images": 1
+  },
+  {
+    "index": 12,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "Câu 4. Nếu và có và thì.",
+    "images": 4
+  },
+  {
+    "index": 14,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "Câu 5. Cho tam giác đồng dạng với tam giác . Chọn khẳng định đúng trong các khẳng định dưới đây:",
+    "images": 2
+  },
+  {
+    "index": 16,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "Câu 6. Cho ABC DEF biết Khi đó góc D bằng:",
+    "images": 4
+  },
+  {
+    "index": 18,
+    "tag": "table",
+    "text": "A. 50 B. 80 C. 60 D. 70",
+    "images": 4
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "Câu 7. Đội văn nghệ khối 8 của trường có 3 bạn nam lớp 8A, 3 bạn nữ lớp 8B, 1 bạn nam lớp 8C và 2 bạn nữ lớp 8C. Chọn ngẫu nhiên một bạn trong đội văn nghệ khối 8 để tham gia tiết mục của trường. Số kết quả có thể là:",
+    "images": 0
+  },
+  {
+    "index": 20,
+    "tag": "table",
+    "text": "A. 9. B. 2. C. 1 . D. 3.",
+    "images": 0
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "Câu 8. Trong mặt phẳng tọa độ , đồ thị hàm số cắt trục tung tại điểm có toạ độ là:",
+    "images": 2
+  },
+  {
+    "index": 22,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "Câu 9. Cho tam giác vuông tại khi đó.",
+    "images": 2
+  },
+  {
+    "index": 24,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "Câu 10. Cho các phương trình dưới đây, phương trình bậc nhất một ẩn là:",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "table",
+    "text": "A. . B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "Câu 11. Trong hộp bút của bạn Hoa có 5 bút bi xanh, 3 bút bi đỏ và 2 bút bi đen. Xác suất thực nghiệm của biến cố “ Bạn Hoa lấy một bút bi đỏ ” là:",
+    "images": 0
+  },
+  {
+    "index": 28,
+    "tag": "table",
+    "text": "A. . B. . C. 1 . D. .",
+    "images": 3
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "Câu 12. Trong mặt phẳng tọa độ , điểm nào dưới đây thuộc đồ thị hàm số ?",
+    "images": 2
+  },
+  {
+    "index": 30,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "Phần 2. (2,0 điểm) Câu trắc nghiệm đúng sai",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "Trong câu 13, 14, hãy chọn đúng hoặc sai cho mỗi ý a), b), c), d).",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "Câu 13. Năm nay tuổi bố gấp lần tuổi Minh. Bố Minh tính rằng sau 24 năm nữa thì tuổi bố chỉ gấp lần tuổi Minh. Gọi tuổi của Minh hiện nay là .",
+    "images": 4
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "a) Sau 24 năm nữa tuổi của Minh là (tuổi).",
+    "images": 2
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "b) Sau 24 năm nữa tuổi của bố Minh là (tuổi).",
+    "images": 2
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "c) Sau 24 năm nữa thì tuổi bố chỉ gấp lần tuổi Minh nên phương trình mô tả bài toán là: .",
+    "images": 3
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "d) Tuổi của bố Minh hiện tại là tuổi.",
+    "images": 2
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "Câu 14.",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "table",
+    "text": "Cho hình chóp tứ giác đều S.ABCD, có độ dài cạnh đáy bằng 10 cm, trung đoạn bằng 13 cm, đường cao bằng 12cm. (Hình bên)",
+    "images": 1
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "a) Nửa chu vi mặt đáy ABCD của hình chóp là 4 0 (cm) .",
+    "images": 1
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "b ) Diện tích mặt đáy ABCD là 100 (cm 2 ).",
+    "images": 1
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "c) Diện tích xung quanh của hình chóp S.ABCD là 260 (cm 2 ) .",
+    "images": 1
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "d) Thể tích của hình chóp là .",
+    "images": 2
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "Phần 3 . (2,0 điểm) Câu hỏi trắc nghiệm trả lời ngắn.",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "Trong các câu từ 15 đến 18, hãy viết câu trả lời/ đáp án vào bài làm mà không cần trình bày lời giải chi tiết.",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "Câu 15. Hệ số góc của đường thẳng là :",
+    "images": 1
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "Trả lời:",
+    "images": 1
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "Câu 16. Giá trị của để đồ thị hàm số với đi qua điểm E là:",
+    "images": 4
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "Trả lời:",
+    "images": 1
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "Câu 17. Phương trình có nghiệm là:",
+    "images": 1
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "Trả lời:",
+    "images": 1
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "Câu 18. Tam giác DEF vuông tại D, có DE = 12 cm, DF = 16 cm. Độ dài cạnh EF là:",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "Trả lời:",
+    "images": 1
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "B. TỰ LUẬN (3,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "Câu 19 . (1,5 điểm) Giải các phương trình sau:",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "a)",
+    "images": 2
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "Câu 20 . (1 điểm)",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "Cho tam giác ABC vuông tại A có Đường cao AH và phân giác BD cắt nhau tại I.",
+    "images": 1
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "a) Tính độ dài các đoạn thẳng .",
+    "images": 1
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "b) Chứng minh: Tam giác đồng dạng với tam giác",
+    "images": 2
+  },
+  {
+    "index": 62,
+    "tag": "p",
+    "text": "Câu 21 . (0,5 điểm) Rút gọn biểu thức sau:",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 64,
+    "tag": "p",
+    "text": "BÀI LÀM",
+    "images": 0
+  },
+  {
+    "index": 65,
+    "tag": "p",
+    "text": "TRẮC NGHIỆM (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 66,
+    "tag": "p",
+    "text": "Phần 1. (3,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 67,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 68,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đáp án",
+    "images": 0
+  },
+  {
+    "index": 69,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 70,
+    "tag": "p",
+    "text": "Phần 2. (2,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 71,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 72,
+    "tag": "table",
+    "text": "Câu 13 14 Đáp án a) ; b) ; c) ; d) a) ; b) ; c) ; d)",
+    "images": 0
+  },
+  {
+    "index": 73,
+    "tag": "p",
+    "text": "Phần 3. (2,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 74,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 75,
+    "tag": "table",
+    "text": "Câu Trả lời 15 16 17 18",
+    "images": 0
+  },
+  {
+    "index": 76,
+    "tag": "h1",
+    "text": "TỰ LUẬN (3,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 77,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 78,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 79,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 80,
+    "tag": "p",
+    "text": "…… ..……………………………………………………..……………………………………",
+    "images": 0
+  },
+  {
+    "index": 81,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 82,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 83,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 84,
+    "tag": "p",
+    "text": "………… ..……………………………………………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 85,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 86,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 87,
+    "tag": "p",
+    "text": "…………………………………………………………………… ..…………………………..",
+    "images": 0
+  },
+  {
+    "index": 88,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 89,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 90,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 91,
+    "tag": "p",
+    "text": "……………………… ..………………………………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 92,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 93,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 94,
+    "tag": "p",
+    "text": "…………………………………………………………………………… ..…………………..",
+    "images": 0
+  },
+  {
+    "index": 95,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 96,
+    "tag": "p",
+    "text": "………………………… .…………………………………………………………………..….",
+    "images": 0
+  },
+  {
+    "index": 97,
+    "tag": "p",
+    "text": "…… ..……………………………..………..…………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 98,
+    "tag": "p",
+    "text": "……………………………………… ..………………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 99,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 100,
+    "tag": "p",
+    "text": "…………………………………………… ..…………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 101,
+    "tag": "p",
+    "text": "……… ..………………………………………………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 102,
+    "tag": "p",
+    "text": "………………………………………………… ..……………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 103,
+    "tag": "p",
+    "text": "…………………………………………………… ..…………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 104,
+    "tag": "p",
+    "text": "……………………………………………………… ..…………..……………………………",
+    "images": 0
+  },
+  {
+    "index": 105,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 106,
+    "tag": "p",
+    "text": "…………………………………………………………… ..…………………………………..",
+    "images": 0
+  },
+  {
+    "index": 107,
+    "tag": "p",
+    "text": "…… ..……………………………………………………………..……………………………",
+    "images": 0
+  },
+  {
+    "index": 108,
+    "tag": "p",
+    "text": "……………………………… ..………………………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 109,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 110,
+    "tag": "p",
+    "text": "……………………………………………………………………… .………………………...",
+    "images": 0
+  },
+  {
+    "index": 111,
+    "tag": "p",
+    "text": "… ..………………………………………………………………………………………..……",
+    "images": 0
+  },
+  {
+    "index": 112,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 113,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 114,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 115,
+    "tag": "p",
+    "text": "…………………………………………… ..…………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 116,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 117,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 118,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 119,
+    "tag": "p",
+    "text": "… ..……………………………………………………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 120,
+    "tag": "p",
+    "text": "……………………………………………………………………………………… ..………..",
+    "images": 0
+  },
+  {
+    "index": 121,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 122,
+    "tag": "p",
+    "text": "… .………………………………………………………………..…………………………….",
+    "images": 0
+  },
+  {
+    "index": 123,
+    "tag": "p",
+    "text": "…………………………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 124,
+    "tag": "p",
+    "text": "… ..……………………………………………………………………………………………..",
+    "images": 0
+  },
+  {
+    "index": 125,
+    "tag": "p",
+    "text": "……… ..……..…………………………………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 126,
+    "tag": "p",
+    "text": "… .………………..…………………..…………………………………………………………",
+    "images": 0
+  },
+  {
+    "index": 127,
+    "tag": "p",
+    "text": "Mã đề 101 Trang 6 / 6",
+    "images": 0
+  }
+]

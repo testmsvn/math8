@@ -1,0 +1,362 @@
+[
+  {
+    "index": 0,
+    "tag": "table",
+    "text": "PHÒNG GIÁO DỤC VÀ ĐÀO TẠO T IỀN HẢI ĐỀ KHẢO SÁT CHẤT LƯỢNG HỌC KÌ II Năm học 2023 - 2024 Môn: TOÁN 8 (Thời gian làm bài 90 phút)",
+    "images": 1
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "I. TRẮC NGHIỆM. (3,0 điểm) Chọn chữ cái đứng trước câu trả lời đúng.",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "Câu 1. Điều kiện xác định của ph ân thức là :",
+    "images": 1
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "Câu 2. Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+    "images": 0
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "Câu 3. Phương trình có nghiệm là:",
+    "images": 1
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "Câu 4. Hệ số góc của đường thẳng là:",
+    "images": 1
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "A. B. C. . D.",
+    "images": 4
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "Câu 5. Điều kiện của tham số m để phương trình là phương trình bậc nhất một ẩn x là:",
+    "images": 1
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 13,
+    "tag": "table",
+    "text": "Biểu đồ cột kép bên cho biết: Số lượng học sinh của hai lớp 8A và 8B của một trường THCS. (sử dụng dữ liệu để trả lời cho C âu 6; Câu 7 )",
+    "images": 1
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "Câu 6. Tổng số học sinh nam của cả hai lớp 8A và 8B là:",
+    "images": 0
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 7. Nhận xét nào sau đây là sai ?",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "A. Lớp 8A có 35 học sinh . B . Lớp 8A có nhiều học sinh hơn lớp 8B .",
+    "images": 0
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "C . Lớp 8B có 36 học sinh . D. Lớp 8B có nhiều học sinh hơn lớp 8A .",
+    "images": 0
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "Câu 8. Trong hộp có 10 tấm thẻ giống nhau được đánh số: Rút ngẫu nhiên một tấm thẻ từ trong hộp. Xác suất của biến cố: \"Rút được tấm thẻ ghi số lẻ\" là:",
+    "images": 1
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "Câu 9. Bộ ba số nào sau đây có thể là ba cạnh của một tam giác vuông.",
+    "images": 0
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "A . B.",
+    "images": 2
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "C. D.",
+    "images": 2
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "Câu 10. Cho theo tỉ số đồng dạng , thì theo tỉ số đồng dạng là:",
+    "images": 3
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "A . B. C. D. 3",
+    "images": 3
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "Câu 11. Cho và có . Điều kiện đ ể theo trường hợp đồng dạng góc - góc là:",
+    "images": 4
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "Câu 12. Một hình chóp tứ giác đều có cạnh đáy bằng , chiều cao hình chóp bằng . Thể tích của hình chóp đó là:",
+    "images": 2
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "A . B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "II. TỰ LUẬN. (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "Bài 1. (2,0 điểm) Cho hai biểu thức và với .",
+    "images": 3
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "a) Tính giá trị của biểu thức A tại .",
+    "images": 1
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "b) Rút gọn biểu thức B.",
+    "images": 0
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "c) Tìm các giá trị nguyên của x để biểu thức nhận giá trị nguyên.",
+    "images": 1
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "Bài 2. (1,0 điểm) Giải toán bằng lập phương trình.",
+    "images": 0
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "Nhân dịp được nghỉ lễ, cả nhà Linh cùng đi du lịch bằng ô tô. Lúc đi ô tô chạy với vận tốc . Lúc về cũng trên cung đường đó ô tô chạy với vận tốc ít hơn lúc đi vì vậy thời gian lúc về nhiều hơn lúc đi là 30 phút. Tính quãng đường từ nhà Linh đến địa điểm du lịch.",
+    "images": 2
+  },
+  {
+    "index": 37,
+    "tag": "table",
+    "text": "Bài 3. (1,0 điểm) Một tấm bìa cứng hình tròn được chia thành 15 hình quạt bằng nhau và đánh số . Được gắn vào trục quay có mũi tên cố định ở tâm. Quay tấm bìa xem mũi tên chỉ vào hình quạt nào khi tấm bìa dừng lại. a) Có bao nhiêu kết quả có thể xảy ra khi quay ngẫu nhiên tấm bìa một lần. Viết tập hợp A các kết quả đó. b) Tính xác suất của các biến cố B: “Mũi tên chỉ vào hình quạt ghi số nguyên tố”.",
+    "images": 2
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "Bài 4. (2,5 điểm) Cho tam giác vuông tại đường cao",
+    "images": 4
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "a) Chứng minh: và",
+    "images": 2
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "b) Chứng minh:",
+    "images": 1
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "c) Gọi M và N lần lượt là trung điểm của và Chứng minh:",
+    "images": 3
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "Bài 5. (0,5 điểm) Cho các số x, y, z thỏa mãn",
+    "images": 1
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "Chứng minh:",
+    "images": 1
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "________________Hết________________",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "Họ và tên học sinh: … ……………….……………….……… … Số báo danh : …… ..",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "PHÒNG GIÁO DỤC-ĐÀO TẠO T IỀN H ẢI HƯỚNG DẪN KHẢO SÁT CHẤT LƯỢNG HỌC KÌ I I Năm học 202 3 - 202 4 Môn: TOÁ N 8 (Hướng dẫn chấm gồm 03 trang) I. Hướng dẫn chung",
+    "images": 1
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "1. Hướng dẫn chấm chỉ trình bày các bước cơ bản của 1 cách giải. Nếu thí sinh làm theo cách khác mà đúng thì vẫn cho điểm tối đa.",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "2. Bài làm của thí sinh đúng đến đâu cho điểm đến đó theo đúng biểu điểm.",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "3. Bài hình học, thí sinh vẽ hình đúng ý nào thì chấm điểm ý đó, thí sinh vẽ sai hình hoặc không vẽ hình thì cho 0 điểm bài hình đó.",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "4. Bài có nhiều ý liên quan tới nhau, nếu thí sinh mà công nhận ý trên (hoặc làm ý trên không đúng) để làm ý dưới mà thí sinh làm đúng thì cho 0 điểm điểm ý đó.",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "II. Đáp án và thang điểm",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "I. TRẮC NGHIỆM. (3,0 điểm) Chọn chữ cái đứng trước câu trả lời đúng.",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "Mỗi câu đúng được 0,25 điểm",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đáp án A C B D C D B A D C B A",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "II. TỰ LUẬN. (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 57,
+    "tag": "table",
+    "text": "Bài/Ý Nội dung Biểu điểm Bài 1. (2,0 điểm) Cho hai biểu thức và với . a) Tính giá trị của biểu thức A tại . b) Rút gọn biểu thức B. c) Tìm giá trị nguyên của x để biểu thức nhận giá trị nguyên. a) 0,5 điểm Với (thỏa mãn điều kiện ) Tại ta có: 0,25 Tính được và kết luận. 0,25 b) 1,0 điểm 0,25 0,25 0,25 và kết luận. 0,25 c) 0,5 điểm Với . Ta có: Lập luận để B nhận giá trị nguyên. 0,25 Ta có bảng sau: Nhận xét t/m t/m t/m t/m 0,25 Kết luận: . Bài 2. (1,0 điểm) Giải toán bằng lập phương trình. Nhân dịp được nghỉ lễ, cả nhà Linh cùng đi du lịch bằng ô tô. Lúc đi ô tô chạy với vận tốc . Lúc về cũng trên cung đường đó ô tô chạy với vận tốc ít hơn lúc đi vì vậy thời gian lúc về nhiều hơn lúc đi là 30 phút. Tính quãng đường từ nhà Linh đến địa điểm du lịch. (1,0 điểm) Vận tốc ô tô lúc về là: Đổi 30 phút = (giờ) Gọi thời gian ô tô đi là: (giờ), điều kiện: 0,25 Khi đó, thời gian ô tô về là: (giờ). Quãng đường ô tô đi: (km). Quãng đường ô tô về: (km). 0,25 Theo bài ra ta có phương trình: 0,25 Vậy quãng đường từ nhà Linh đến địa điểm du lịch là: (km). 0,25 Bài 3. (1,0 điểm) Một tấm bìa cứng hình tròn được chia thành 15 hình quạt bằng nhau và đánh số . Được gắn vào trục quay có mũi tên cố định ở tâm. Quay tấm bìa xem mũi tên chỉ vào hình quạt nào khi tấm bìa dừng lại. a) Có bao nhiêu kết quả có thể xảy ra khi quay ngẫu nhiên tấm bìa một lần. Viết tập hợp A các kết quả đó. b) Tính xác suất của các biến cố B: “Mũi tên chỉ vào hình quạt ghi số nguyên tố”. a) 0,5 điểm Có 15 kết quả có thể xảy ra khi quay ngẫu nhiên tấm bìa một lần. 0,25 0,25 b) 0,5 điểm Có 6 kết quả thuận lợi cho biến cố B là: . 0,25 Tính được xác suất của biến cố B là: 0,25 Bài 4. (2,5 điểm) Cho tam giác vuông tại đường cao a) Chứng minh: và b) Chứng minh: c) Gọi M và N lần lượt là trung điểm của và Chứng minh: a) 1,0 điểm a) Chứng minh: và Xét vuông tại A và vuông tại H có: chung Do đó 0,5 Vì Suy ra 0,25 Nên 0,25 b) 1,0 điểm b) Chứng minh: Vì (cm/a) suy ra 0,25 Xét vuông tại H và vuông tại H có: (cmt) nên 0,25 Suy ra 0,25 hay . 0,25 c) 0,5 điểm c) Gọi M và N lần lượt là trung điểm của và Chứng minh: Chứng minh: Suy ra hay (1) 0,25 Chỉ ra được: MN là đường trung bình của Do đó suy ra (2) Từ (1) và (2) suy ra Hay 0,25 Bài 5. (0,5 điểm) Cho các số x, y, z thỏa mãn Chứng minh: Ta có: Mà Nên Hay 0,25 Ta có: Mà Nên 0,25",
+    "images": 102
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

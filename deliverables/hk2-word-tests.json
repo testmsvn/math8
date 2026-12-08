@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "word_sources": 30,
+  "term2_exams": 30,
+  "term2_questions": 505,
+  "combined_exams": 58,
+  "combined_questions": 877,
+  "checks": [
+    "Kì 2: 30 đề Word, chọn đáp án, lưu/khôi phục, giữ đồng hồ, nộp và xem lại",
+    "Đúng/sai một nhận định và công thức trong phần lời giải Word",
+    "505 câu Word render đủ ảnh; điện thoại không tràn ngang",
+    "Bảo toàn 372 câu Kì 1 và phiên làm bài đã lưu"
+  ]
+}

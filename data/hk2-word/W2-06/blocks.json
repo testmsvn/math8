@@ -1,0 +1,770 @@
+[
+  {
+    "index": 0,
+    "tag": "p",
+    "text": "ĐỀ KIỂM TRA CUỐI HỌC KÌ II TOÁN 8",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "(Thời gian làm bài: 90 phút)",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "A – Trắc nghiệm (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "Câu 1. Trong các phương trình sau, phương trình nào là phương trình bậc nhất một ẩn?",
+    "images": 0
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "Câu 2. Đường thẳng song song với đường thẳng khi",
+    "images": 2
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "Câu 3. Chu vi một mảnh vườn hình chữ nhật là . Nếu gọi chiều rộng mảnh vườn là thì chiều dài của mảnh vườn là",
+    "images": 2
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "A. (m) B. (m) C. (m) D. (m )",
+    "images": 4
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "Câu 4. Gọi x (km/h) là vận tốc của canô thứ nhất. Canô thứ nhất có vận tốc ít hơn canô thứ hai là 4 (km/h) . Khi đó vận tốc của canô thứ hai được biểu thị là",
+    "images": 0
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "Câu 5. Cho các miếng bìa sau.",
+    "images": 0
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "Miếng bìa nào sau khi gấp và dán lại thì được một hình chóp tứ giác đều?",
+    "images": 0
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "A. Hình 2 B. Hình 1 C. Hình 4 D. Hình 3",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "Câu 6. Hình chóp tam giác đều có cạnh đáy dài 5cm và trung đoạn dài 6cm. Diện tích xung quanh của hình chóp là",
+    "images": 0
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "Câu 7. Một hình chóp tứ giác đều có thể tích là , chu vi đáy là . Khi đó độ dài đường cao của hình chóp là",
+    "images": 2
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "Câu 8. Trong hộp bút của bạn Hoa có 5 bút bi xanh, 3 bút bi đỏ và 2 bút bi đen. Rút ngẫu nhiên 1 chiếc bút trong hộp. Số kết quả có thể của hành động trên là",
+    "images": 0
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "A. 10 B. C. 5 D. 0,2",
+    "images": 1
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "Câu 9. Lớp 8C có 38 bạn, trong đó có 17 nữ. Cô giáo chọn ngẫu nhiên một bạn làm sao đỏ. Xác suất cô chọn được một bạn nam là",
+    "images": 0
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "Câu 10. Bác Lan muốn may một cái lều cắm trại bằng vải bạt có dạng hình chóp tứ giác đều với diện tích đáy là 4m 2 , chiều cao của cái lều là 3m. Thể tích khoảng không bên trong lều là",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "A. 12 m 3 B. 4 m 3 C. 10 m 3 D. 6 m 3",
+    "images": 0
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "Câu 11. Bạn An gieo một con xúc xắc nhiều lần và thống kê kết quả các lần gieo ở bảng sau:",
+    "images": 0
+  },
+  {
+    "index": 28,
+    "tag": "table",
+    "text": "Mặt 1 chấm 2 chấm 3 chấm 4 chấm 5 chấm 6 chấm Số lần xuất hiện 10 8 6 12 4 10",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "Xác suất của biến cố “Xuất hiện mặt có số chấm là số chẵn” là",
+    "images": 0
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "Câu 12. Trên giá sách của thư viện có 20 cuốn sách trong đó có 14 cuốn sách tham khảo. Người ta đặt thêm 4 cuốn sách tham khảo thư viện mới mua vào giá sách. Bạn An đến thư viện mượn sách, bạn chọn ngẫu nhiên 1 cuốn sách trên giá. Xác suất để chọn được một cuốn sách tham khảo là",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "A. 1 B. 0,9 C. 0,7 D. 0,75",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "PHẦN II. Câu trắc nghiệm đúng sai ( 2,0 điểm) :",
+    "images": 0
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "Thí sinh trả lời từ câu 1 đến câu 2 . Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.",
+    "images": 0
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "Câu 1. Cho đường thẳng (d): y = (m + 2)x – 5.",
+    "images": 0
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "a) Với m = 2 thì đường thẳng (d) đi qua điểm A(1; -5)",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "b) Đường thẳng (d) song song với đường thẳng y = -x + 3 khi m = -3",
+    "images": 0
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "c) Với điều kiện đường thẳng (d) cắt đường thẳng y = 3x + m .",
+    "images": 1
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "d) Khi m = 18 thì đường thẳng (d) cắt đường thẳng y = -4x + 1 tại điểm nằm trên trục hoành.",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "Câu 2. Theo kế hoạch, một phân xưởng được giao dệt một số tấm thảm trong ngày. Nhưng trong thực tế, do tổ tăng năng suất mỗi ngày dệt thêm 4 tấm thảm nên đã hoàn thành sau ngày và làm thêm được 22 tấm thảm . Gọi số tấm thảm phân xưởng được giao là x ( , tấm)",
+    "images": 3
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "a) Số tấm thảm thực tế làm được là x 22 (tấm)",
+    "images": 1
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "b) Số tấm thảm làm được một ngày theo kế hoạch là (tấm)",
+    "images": 1
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "c) Theo bài ra ta có:",
+    "images": 1
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "d) Nếu mỗi tấm thảm làm ra bán được 250 nghìn đồng thì sau 18 ngày số tiền thu được khi bán thảm là 125 triệu đồng.",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "PHẦN III. Câu trắc nghiệm trả lời ngắn (2,0 điểm) : Thí sinh trả lời từ câu 1 đến câu 4 .",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "Câu 1. Cho đường thẳng y = 3x + 2 và đường thẳng y = x – m + 5. Để hai đường thẳng cắt nhau tại điểm trên trục tung thì m bằng bao nhiêu?",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "Câu 2. Nghiệm của phương trình là x = ……",
+    "images": 1
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "Câu 3. Mái của một cái chòi trên bãi biển có dạng hình chóp tứ giác đều có cạnh đáy dài 1,5 m; trung đoạn dài 1,2 m. Tính diện tích vải bạt cần dùng để phủ mái chòi, biết rằng người ta phủ mái bằng hai lớp vải bạt ( không tính phần viền xung quanh, đơn vị tính m 2 ).",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "Câu 4. Một hộp đựng 52 thẻ được đánh số theo thứ tự từ 1 đến 52 (không có hai thẻ nào đánh số trùng nhau). Rút ngẫu nhiên một tấm thẻ có trong hộp. Xác suất của biến cố “Thẻ rút được là số chia hết cho 2 nhưng không chia hết cho 5’’ (kết quả làm tròn đến hàng phần mười).",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "B – Tự luận (3,0 điểm): Thí sinh làm bài từ câu 1 đến câu 4 vào tờ giấy thi",
+    "images": 0
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "Câu 1 (0,5 điểm): Giải phương trình sau:",
+    "images": 1
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "Câu 2 (1,0 điểm): Ông Khoa dự định mua một chiếc ti vi với giá 17 triệu đồng. Để có đủ tiền mua chiếc ti vi trên, ngoài số tiền hiện ông đã tiết kiệm được là 3 triệu đồng, mỗi tháng ông còn dự định tiết kiệm thêm 1,5 triệu đồng. Nếu như vậy, gọi y (triệu đồng) là số tiền ông Khoa tiết kiệm được sau x tháng tính từ thời điểm hiện tại.",
+    "images": 0
+  },
+  {
+    "index": 62,
+    "tag": "p",
+    "text": "a) Thiết lập công thức tính y theo x. Khi đó y có phải hàm số bậc nhất của x không? Vì sao?",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "b) Ông Khoa phải tiết kiệm ít nhất bao nhiêu tháng thì đủ số tiền mua ti vi.",
+    "images": 0
+  },
+  {
+    "index": 64,
+    "tag": "p",
+    "text": "Câu 3. (1,0 điểm): Người ta làm một bungalow (Bungalow kiểu nhà nhỏ gọn, và có mái được thiết kế theo dạng hình chóp tứ giác đều – tức là mái cao và dốc. Đây là kiểu kiến trúc khá độc đáo và thường được sử dụng cho các khu nghỉ dưỡng, homestay, hoặc nhà nghỉ dưỡng cá nhân vì có vẻ ngoài ấn tượng và gần gũi với thiên nhiên.) dạng hình chóp tứ giác đều có chiều cao , cạnh sàn nhà bằng . Người ta chia đôi làm 2 tầng bằng một mặt phẳng song song với mặt sàn nhà, cách đỉnh của hình chóp một khoảng bằng nửa chiều cao của bungalow. Biết theo quy định xây dựng, một người cần tối thiểu không khí trong nhà.",
+    "images": 3
+  },
+  {
+    "index": 65,
+    "tag": "p",
+    "text": "",
+    "images": 2
+  },
+  {
+    "index": 66,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 67,
+    "tag": "p",
+    "text": "a) Tính thể tích của cả ngôi nhà.",
+    "images": 0
+  },
+  {
+    "index": 68,
+    "tag": "p",
+    "text": "b) Tính số người tối đa có thể ở được trong tầng dưới của bungalow.",
+    "images": 0
+  },
+  {
+    "index": 69,
+    "tag": "p",
+    "text": "Câu 4. Một túi đựng 16 viên bi cùng khối lượng và kích thước, chỉ khác màu trong đó có 7 viên bi màu đỏ, 5 viên bi màu xanh, còn lại là màu vàng. Người ta cho thêm vào túi ban đầu một số viên bi màu vàng. Sau đó lấy ngẫu nhiên 1 viên bi trong túi. Biết xác suất để không lấy được viên bi màu vàng là . Tính số viên bi màu vàng bỏ thêm vào túi ?",
+    "images": 1
+  },
+  {
+    "index": 70,
+    "tag": "p",
+    "text": "………………………… Hết ………………………",
+    "images": 0
+  },
+  {
+    "index": 71,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 72,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 73,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 74,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 75,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 76,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 77,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 78,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 79,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 80,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 81,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 82,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 83,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 84,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 85,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 86,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 87,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 88,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 89,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 90,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 91,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 92,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 93,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 94,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 95,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 96,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 97,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 98,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 99,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 100,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 101,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 102,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 103,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 104,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 105,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 106,
+    "tag": "table",
+    "text": "UBND PHƯỜNG PHÙ LIỄN T RƯỜNG TRẦN PHÚ (Hướng dẫn chấm gồm: 02 trang) HƯỚNG DẪN CHẤM ĐỀ KIỂM TRA CUỐI HỌC KÌ II Môn thi: Toán 8",
+    "images": 1
+  },
+  {
+    "index": 107,
+    "tag": "p",
+    "text": "",
+    "images": 2
+  },
+  {
+    "index": 108,
+    "tag": "p",
+    "text": "A – Trắc nghiệm (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 109,
+    "tag": "p",
+    "text": "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm) . Mỗi ý đúng được 0,25 điểm.",
+    "images": 0
+  },
+  {
+    "index": 110,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đáp án A C B C B A B A C B D D",
+    "images": 0
+  },
+  {
+    "index": 111,
+    "tag": "p",
+    "text": "PHẦN II. Câu trắc nghiệm đúng - sai (2,0 điểm). Mỗi câu đúng được 1,0 điểm.",
+    "images": 0
+  },
+  {
+    "index": 112,
+    "tag": "p",
+    "text": "- Trả lời đúng 1 ý được 0,1 điểm",
+    "images": 0
+  },
+  {
+    "index": 113,
+    "tag": "p",
+    "text": "- Trả lời đúng 2 ý được 0,25 điểm",
+    "images": 0
+  },
+  {
+    "index": 114,
+    "tag": "p",
+    "text": "- Trả lời đúng 3 ý được 0,5 điểm",
+    "images": 0
+  },
+  {
+    "index": 115,
+    "tag": "p",
+    "text": "- Trả lời đúng 4 ý được 1,0 điểm",
+    "images": 0
+  },
+  {
+    "index": 116,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 117,
+    "tag": "table",
+    "text": "Câu a b c d 1 S Đ Đ Đ 2 S Đ S S",
+    "images": 0
+  },
+  {
+    "index": 118,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 119,
+    "tag": "p",
+    "text": "PHẦN III. Câu trắc nghiệm trả lời ngắn (2,0 điểm). Mỗi ý đúng được 0,5 điểm.",
+    "images": 0
+  },
+  {
+    "index": 120,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 Đáp án 3 -2,5 7,2 0,4",
+    "images": 0
+  },
+  {
+    "index": 121,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 122,
+    "tag": "p",
+    "text": "B – Tự luận (3,0 điểm):",
+    "images": 0
+  },
+  {
+    "index": 123,
+    "tag": "table",
+    "text": "Câu Phần Đáp án Điểm 1 ( 0,5đ ) 8x – 4 - 12x = 3x +6 -7x = 10 x = Vậy nghiệm của phương trình là: x = 0,25 0,25 2 (1,0đ) a (0,5 đ) Lập được công thức y là hàm số bậc nhất của x vì với mỗi giá trị của x xác định được chỉ một giá trị của y và hàm số có dạng y = ax + b ( a = 1,5; b = 3) 0,25 0,25 b (0,5 đ) Với y = 17 ta có , tìm được Vậy sau ít nhất 10 tháng ông Khoa sẽ tiết kiệm đủ tiền mua ti vi. 0,25 0,25 3 (1, 0 đ) a (0,5 đ) Thể tích cả ngôi nhà là: 0,5 b (0,5 đ) Thể tích của hình chóp trên là Thể tích phần không gian còn lại ở tầng dưới là Vậy căn bungalow có thể ở được tối đa số người là: (người) 0,25 0,25 4 (0,5đ) Gọi số viên bi màu vàng cần thêm vào là x (viên, x Xác suất để không lấy được viên bi màu vàng là Nên Giải phương trình ta được x = 2 Vậy cần thêm vào 2 viên bi màu vàng 0,25 0,25",
+    "images": 14
+  },
+  {
+    "index": 124,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 125,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 126,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 127,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]
