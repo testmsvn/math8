@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-12-08T09:10:02.488705+00:00",
+  "exams_per_term": {
+    "1": 20,
+    "2": 20
+  },
+  "questions_per_term": {
+    "1": 303,
+    "2": 357
+  },
+  "question_types": {
+    "multiple_choice": 450,
+    "essay": 202,
+    "true_false": 3,
+    "short_answer": 4,
+    "fill_blank": 1
+  },
+  "source_count": 40,
+  "auto_gradable_mc": 450,
+  "all_exam_totals_equal_10": true,
+  "primary_publication_independently_verified": false,
+  "source_policy": "Institution identified in the Word paper; downloaded from ToanMath republications, not represented as primary official websites.",
+  "specific_review_notes": [
+    {
+      "question_id": "R1-18-Q09",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q10",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q11",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q12",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q13",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q14",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q15",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q16",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-18-Q17",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-28-Q13",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-28-Q14",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-28-Q15",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-28-Q16",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-28-Q17",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-32-Q09",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-32-Q10",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-32-Q11",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-32-Q12",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-32-Q13",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R1-32-Q14",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-10-Q13",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-10-Q14",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-10-Q15",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-10-Q16",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-29-Q13",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-29-Q14",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-29-Q15",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-29-Q16",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-29-Q17",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-29-Q18",
+      "issues": [
+        "SOURCE_GUIDE_LABEL_LAYOUT_CHECKED"
+      ]
+    },
+    {
+      "question_id": "R2-20-Q18",
+      "issues": [
+        "LEGACY_GLYPH_IN_SOURCE_GUIDE"
+      ]
+    }
+  ],
+  "metadata_notes": [
+    "Topic and cognitive-level labels left null where no question-level source mapping was verified.",
+    "Question text is indexed for search. The word_render images are authoritative for formulas, diagrams and tables.",
+    "Rows in marking guides with misnumbered labels are matched by content and documented in scripts/rebuild40_spec.py and build_rebuild40.py.",
+    "Only exact multiple-choice answers are auto-graded. All other question types require teacher assessment."
+  ]
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "index": 0,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "table",
+    "text": "PHÒNG GIÁO DỤC VÀ ĐÀO TẠO THẠCH THẤT Họ và tên:……………………………... Lớp:……Trường:……………………... BÀI KIỂM TRA HỌC KÌ I N ăm học: 2024 – 2025 MÔN: TOÁN LỚP 8 ( Thời gian: 90 phút không kể thời gian giao đề) (Bài kiểm tra gồm 04 trang)",
+    "images": 2
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "Lời phê của thầy, cô giáo Điểm",
+    "images": 2
+  },
+  {
+    "index": 3,
+    "tag": "table",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "(Học sinh làm trực tiếp vào bài kiểm tra này)",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "PHẦN I. TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "Hãy khoanh tròn vào chữ cái in hoa đứng trước phương án đúng trong mỗi câu sau:",
+    "images": 0
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "Câu 1: Trong các biểu thức đại số sau, biểu thức nào là đơn thức?",
+    "images": 0
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "Câu 2: Trong những đơn thức sau, đơn thức nào là đơn thức thu gọn?",
+    "images": 0
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "A. . B. . C. D.",
+    "images": 4
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "Câu 3: Điền vào chỗ trống sau: .",
+    "images": 1
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "A. . B. . C. 4. D. 2.",
+    "images": 2
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "Câu 4: Biểu thức được viết dưới dạng tích là:",
+    "images": 1
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "A. B.",
+    "images": 2
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "C. D.",
+    "images": 2
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 5: Kết quả rút gọn phân thức là:",
+    "images": 1
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "Câu 6: Thực hiện phép tính ta được kết quả là:",
+    "images": 1
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "Câu 7: Hàm số không là hàm số bậc nhất khi",
+    "images": 1
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "A. a = 0 B. C. a > 0. D. a < 0.",
+    "images": 1
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "Câu 8: Biết đồ thị hàm số đi qua điểm Giá trị của là",
+    "images": 3
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "Câu 9: Hình chóp tứ giác đều có mặt bên là hình gì?",
+    "images": 0
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "A. Hình chữ nhật B. Hình vuông C. Hình tam giác D. Tam giác cân",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "Câu 10: Cho tứ giác ABCD, trong đó góc A + góc B = 120 0 . Tổng góc C + góc D bằng:",
+    "images": 0
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "A. B. C. D. .",
+    "images": 4
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "Câu 11: Hình chữ nhật là tứ giác:",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "A. Có hai cạnh vừa song song vừa bằng nhau. B. Có bốn góc vuông.",
+    "images": 0
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "C. Có bốn cạnh bằng nhau và bốn góc vuông. D. Có bốn cạnh bằng nhau.",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "Câu 12: Trong các phát biểu sau, phát biểu nào sai ?",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "A. Tứ giác có hai đường chéo vuông góc là hình thoi",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "B. Tứ giác có các cặp cạnh đối bằng nhau là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "C. Tứ giác có bốn góc vuông là hình chữ nhật",
+    "images": 0
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "D. Tứ giác có hai cạnh đối song song là hình thang",
+    "images": 0
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "II. TỰ LUẬN (7 điểm)",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "Bài 1. (1,5 điểm) Phân tích các đa thức sau thành nhân tử:",
+    "images": 0
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "a) b) c)",
+    "images": 3
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "Bài 2. (1,0 điểm) Tìm , biết:",
+    "images": 1
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "a) b)",
+    "images": 2
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "Bài 3. ( 1,5 điểm ) Cho với",
+    "images": 2
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "a) Rút gọn biểu thức",
+    "images": 1
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "b) Tính giá trị của biểu thức tại",
+    "images": 2
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "Bài 4. (2,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "table",
+    "text": "1 . Một công trình trang trí có dạng hình chóp tứ giác đều với độ dài cạnh đáy 2 m và chiều cao của tam giác mặt bên kẻ từ đỉnh của hình chóp bằng 2 ,5 m. Người ta muốn sơn phủ bên ngoài bốn mặt công trình này. Biết rằng cứ mỗi mét vuông sơn cần trả 35000 đồng. Cần trả bao nhiêu tiền để hoàn thành việc sơn phủ đó?",
+    "images": 1
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "2. Cho tam giác ABC vuông tại A, đường cao AH. Gọi D, E lần lượt là các hình chiếu của H trên AB và AC.",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "a) Chứng minh AEHD là hình chữ nhật.",
+    "images": 0
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "b) Cho AB = 6 cm, AC = 8 cm, BH = 3,6 cm. Tính BC, DE.",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "c) Gọi M là trung điểm của BC. Chứng minh AM DE.",
+    "images": 1
+  },
+  {
+    "index": 50,
+    "tag": "table",
+    "text": "Bài 5. (0,5 điểm) Cho Tính giá trị của biểu thức sau:",
+    "images": 2
+  },
+  {
+    "index": 51,
+    "tag": "table",
+    "text": "PHÒNG GIÁO DỤC VÀ ĐÀO TẠO THẠCH THẤT (Đáp án gồm 03 trang) HƯỚNG DẪN, BIỂU ĐIỂM CHẤM BÀI KIỂM TRA HỌC KÌ I Năm học: 2024 - 2025 MÔN: TOÁN LỚP 8",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "PHẦN I: TRẮC NGHIỆM (3,0 điểm): Mỗi câu trả lời đúng được 0,25 điểm",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đáp án A C B D A A A C D B B A",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "PHẦN II: TỰ LUÂN (7,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "table",
+    "text": "BÀI Ý HƯỚNG DẪN ĐIỂM 1 (1,5 điểm) a) 0,5 b) 0,5 c) 0,5 2 (1,0 điểm) a) Vậy 0,5 b) Ta xét 2 trường hợp sau: Trường hợp 1: Trường hợp 2: Vậy 0,5 3 (1,5 điểm) a) = = = 1,0 b) Khi x = 3 (TMĐK) thì 0,5 4 (2,5 điểm) 1) Diện tích xung quanh của công trình đó là: Số tiền cần trả để hoàn thành việc sơn phủ là: (đồng) 0,25 0,25 2) Vẽ đúng hình đến câu a 0,25 a) Ta có: (giả thiết) là hình chữ nhật 0,5 b) Do tam giác ABC vuông tại A nên theo định lí Pythagore, ta có: Do đó Do tam giác ABH vuông tại H nên theo định lí Pythagore, ta có: Do đó 0,25 0,25 0,25 c) Gọi O là giao điểm của AH và DE I là giao điểm của AM và DE Chỉ ra được Do đó AM DE. 0,25 0,25 5 (0,5 điểm) Ta có: Mà nên . Suy ra Ta có: Mà nên Suy ra Khi đó Vậy 0,25 0,25",
+    "images": 57
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "Chú ý : - Học sinh làm cách khác đúng vẫn cho điểm tối đa ;",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "- Điểm toàn bài làm tròn đến 0,5 điểm ./.",
+    "images": 0
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "--------------------- Hết ------------------------",
+    "images": 0
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 62,
+    "tag": "p",
+    "text": "4",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

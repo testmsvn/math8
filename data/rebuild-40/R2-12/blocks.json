@@ -1,0 +1,356 @@
+[
+  {
+    "index": 0,
+    "tag": "p",
+    "text": "5",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "table",
+    "text": "PHÒNG GIÁO DỤC VÀ ĐÀO TẠO H UYỆN VỤ BẢN ĐỀ CHÍNH THỨC ĐỀ KHẢO SÁT CHẤT LƯỢNG HỌC KÌ II NĂM HỌC 2023-2024 Môn: Toán 8 (Thời gian làm bài: 90 phút)",
+    "images": 2
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "PHẦN I: TRẮC NGHIỆM (2.0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "Câu 1 . Biểu thức nào sau đây không phải là phân thức đại số?",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "table",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "Câu 2. Với điều kiện nào của thì phân thức có nghĩa?",
+    "images": 2
+  },
+  {
+    "index": 7,
+    "tag": "table",
+    "text": "A. . B. . C. . D.",
+    "images": 4
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "Câu 3. Phân thức bằng phân thức nào sau đây ?",
+    "images": 1
+  },
+  {
+    "index": 9,
+    "tag": "table",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "Câu 4. Phương trình nào sau đây là phương trình bậc nhất một ẩn?",
+    "images": 0
+  },
+  {
+    "index": 11,
+    "tag": "table",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "Câu 5. Phương trình có tập nghiệm là",
+    "images": 1
+  },
+  {
+    "index": 13,
+    "tag": "table",
+    "text": "A. . B. . C. . D.",
+    "images": 4
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "Câu 6. Điểm thuộc đồ thị hàm số y = 2x - 5 là",
+    "images": 0
+  },
+  {
+    "index": 15,
+    "tag": "table",
+    "text": "A. (4; 3) B. (3; -1) C. (-4;-3 ) D. (2; 1)",
+    "images": 0
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 7. Hình nào đồng dạng với hình a) trong các hình sau?",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 18,
+    "tag": "table",
+    "text": "A. Hình b). B. Hình c). C. Hình d). D. Hình b) và hình c).",
+    "images": 0
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "Câu 8. Cho tam giác MNP vuông tại M có MN = 6 cm, NP = 10 cm. Độ dài cạnh MP bằng",
+    "images": 0
+  },
+  {
+    "index": 20,
+    "tag": "table",
+    "text": "A. 7 cm. B. 8 cm. C. 9 cm . D. 10 cm .",
+    "images": 0
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "II. TỰ LUẬN. ( 8 ,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "Bài 1. (1, 0 điểm) Rút gọn biểu thức",
+    "images": 0
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "Bài 2. (1,75 điểm) Cho đường thẳng và đường thẳng",
+    "images": 2
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "a) Vẽ đồ thị hai hàm số trên cùng một mặt phẳng tọa độ.",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "b) Tìm t ất cả các giá trị của m để đường thẳng ( với đi qua giao điểm của hai đường thẳng và",
+    "images": 4
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "Bài 3. (1,75 điểm) Một hình chữ nhật có chu vi bằng . Nếu tăng chiều dài thêm và giảm chiều rộng đi thì diện tích hình chữ nhật tăng thêm . Tính các kích thước của hình chữ nhật.",
+    "images": 4
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "Bài 4. (3,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "table",
+    "text": "1. Nhà bạn An ở vị trí B, nhà bạn Hải ở vị trí C (hình vẽ bên), biết rằng tứ giác AMNC là hình vuông và B là trung điểm của AM. Hai bạn đi bộ cùng một vận tốc trên con đường BC đến điểm D. Bạn An xuất phát lúc 7 h 30. Hỏi bạn Hải phải xuất phát lúc mấy giờ để gặp bạn An lúc 8 h tại điểm D?",
+    "images": 1
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "2. Bóng của một ngôi nhà trên mặt đất có độ dài AC = 2 m. Cùng thời điểm đó, một cột đèn MN = 1,8 m có bóng dài EM = 0,72 m.",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "a) Chứng minh  ABC đồng dạng với  MNE.",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "b) Tính chiều cao AB của ngôi nhà.",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "c ) Bác An muốn làm một cái thang để lên mái nhà, em hãy tính giúp bác An phải làm cái thang dài khoảng bao nhiêu? (Biết để an toàn thì chân thang phải đặt cách chân tường 1,5 m).",
+    "images": 1
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "Bài 5 . (0,5 điểm) Chứng minh rằng:",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "--- HẾT ---",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "ĐÁP ÁN BIỂU ĐIỂM",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "TRẮC NGHIỆM: Mỗi câu trả lời đúng được 0,25 điểm.",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 Đ áp án D C D B A A B B",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "B. TỰ LUẬN",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "table",
+    "text": "Nội dung chi tiết Điểm Bài 1 Rút gọn biểu thức 0,25 0,25 0,25 0,25 Bài 2 a)+ Vẽ đồ thị hàm số Cho ta được điểm (-1; 3) thuộc đồ thị hàm số Vẽ đường thẳng đi qua hai điểm O(0; 0) và (-1;3) ta được đồ thị hàm số + Vẽ đồ thị hàm số Lập bảng x 0 -2 2 0 Vẽ đường thẳng đi qua hai điểm (0; 2); (-2; 0) ta được đồ thị hàm số y x b)Hoành độ giao điểm của 2 đường thẳng (d): và (d’): là nghiệm của phương trình Với Vậy giao điểm của (d) và (d’) là Đường thẳng đi qua điểm (TM) Vậy 0,25 0,25 0,5 0,25 0,25 0,25 Bài 3 Nửa chu vi của hình chữ nhật là: . Gọi chiều dài của hình chữ nhật là . Điều kiện Chiều rộng của hình chữ nhật là . Diện tích của hình chữ nhật là Chiều dài của hình chữ nhật sau khi tăng là . Chiều rộng của hình chữ nhật sau khi giảm là: . Diện tích của hình chữ nhật lúc sau là: Theo đề bài, ta có phương trình: (thỏa mãn) Chiều rộng của hình chữ nhật là . Vậy chiều dài và chiều rộng của hình chữ nhật lần lượt là và . 0,25 0,25 0,25 0,25 0,25 0,25 0,25 Bài 4. 1 Do tứ giác AMNC là hình vuông nên AN là phân giác Hay AD là phân giác Do đó bạn Hải phải đi quãng đường dài gấp đôi bạn An, mà hai bạn đi bộ cùng một vận tốc , nên thời gian Hải gấp đôi bạn An Vậy bạn Hải phải xuất phát lúc 7 h thì gặp bạn An tại D lúc 8 h 0,25 0,25 0,25 0,25 Bài 4. 2 Chứng minh hai tam giác ABC và MNE đồng dạng Vì cùng một thời điểm các tia nắng mặt trời tạo với mặt đất các góc bằng nhau nên . Thực tế thì ngôi nhà và cột đèn phải vuông góc với mặt đất nên ta có  ABC và  MNE có Vậy  ABC  MNE (g-g) 0,25 0,25 Tính chiều cao ngôi nhà  ABC  MNE Suy ra: 0,25 0,5 Vậy chiều cao ngôi nhà là 5m 0,25 Tính chiều dài thang Gọi chân thang là D ta có tam giác ABD vuông Theo định lí pythagore ta có Vậy bác An cần phải làm cái thang khoảng 5,2m 0,25 0,25 Bài 5. Có . Vậy 0,25 0,25",
+    "images": 75
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "Lưu ý: Cách làm khác đúng vẫn cho điểm",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

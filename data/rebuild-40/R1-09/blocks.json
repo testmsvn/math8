@@ -1,0 +1,614 @@
+[
+  {
+    "index": 0,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "table",
+    "text": "P HÒNG GD&ĐT HẢI HẬU ĐỀ CHÍNH THỨC ĐỀ KHẢO SÁT CHẤT LƯỢNG HỌC KỲ I NĂM HỌC 2023 - 2024 Môn Toán lớp 8 Thời gian làm bài: 90 phút (không kể thời gian giao đề)",
+    "images": 1
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "(Đề khảo sát gồm 02 trang)",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "I. PHẦN TRẮC NGHIỆM (3 điểm)",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "Hãy chọn phương án trả lời đúng và viết chữ cái đứng trước phương án đó vào bài làm.",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "Câu 1 . Bậc của đa thức là",
+    "images": 1
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "A . 4. B . 5. C . 6. D . 7.",
+    "images": 0
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "Câu 2. Đa thức \u0007\u0003\b chia hết cho đơn thức nào sau đây?",
+    "images": 1
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "A. 3x 4 . B. - \u0007\u0003 3 x 4. \b C. -2x 3 y . \u0007\u0003\b D. 2xy 3 .",
+    "images": 0
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "Câu 3 . Nếu x = 2023 và y = 2024 thì giá trị của biểu thức x 2 – 2xy + y 2 bằng",
+    "images": 0
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "A. – 1. B. 1. C. 2023. D. 2024.",
+    "images": 0
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "Câu 4. Giá trị của đa thức \u0007\u0003\b tại x = 1, y = -1 là",
+    "images": 1
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "A. -18. B. 18. C. 7. D. -7.",
+    "images": 0
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "Câu 5. Tập hợp tất cả các giá trị của x thỏa mãn là",
+    "images": 1
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "Câu 6 . Tứ giác có hai đường chéo cắt nhau tại trung điểm của mỗi đường và vuông góc với nhau thì tứ giác đó là",
+    "images": 0
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "A. Hình thang . B. Hình bình hành . C. Hình chữ nhật . D. Hình thoi .",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "Câu 7. Hình thang cân có . Khi đó s ố đo bằng A. . B. . C. . D. .",
+    "images": 7
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "Câu 8. Cho tam giác có , AD = 4 cm, BD = 8 cm, AE = 3 cm. Khi đó độ dài đoạn thẳng CE là A. . B. . C. . D. .",
+    "images": 6
+  },
+  {
+    "index": 19,
+    "tag": "table",
+    "text": "Câu 9. Một mảnh đất hình hình chữ nhật có chiều dài x+15 (m), chiều rộng x (m). Người ta muốn làm một sân bóng mini (phần tô đậm) trên mảnh đất đó với lối đi rộng 3 m xung quanh sân (như hình vẽ) . B iểu thức tính diện tích sân bóng theo x là A. (x + 9)(x - 3). B. x(x + 15). C. (x + 12)(x - 3). D. (x + 9)(x - 6).",
+    "images": 1
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "Câu 10. Trong các đẳng thức dưới đây, đẳng thức nào đúng ?",
+    "images": 0
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "A. . B. .",
+    "images": 2
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "C . . D. .",
+    "images": 2
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "Câu 11. Đ a thức M thỏa mãn đẳng thức là",
+    "images": 1
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "A . . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "Câu 12. Cho tam giác có . Gọi H là trực tâm tam giác. Khi đó có số đo là",
+    "images": 3
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "A. . B. . C. . D. .",
+    "images": 4
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "II. PHẦN TỰ LUẬN (7 điểm)",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "Bài 1 (2,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "1) Thu gọn các biểu thức:",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "a)",
+    "images": 1
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "b)",
+    "images": 1
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "2) Phân tích các đa thức sau thành nhân tử:",
+    "images": 0
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "a)",
+    "images": 1
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "b)",
+    "images": 1
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "Bài 2 (1,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "a) Tìm x biết: (4x - 1)(3 + x) = (12x 3 + 9x 2 - 21x): 3x",
+    "images": 0
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "b) Cho x + y = 5 và xy = 6. Tính giá trị của biểu thức M = (x – y) 2 – 2x – 2y .",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "Bài 3 (2,5 điểm) Cho ABC vuông cân tại A, trên cạnh BC lấy điểm M (sao cho MB < MC), từ M kẻ MD vuông góc với AB (D thuộc AB) và M E vuông góc với AC ( E thuộc AC) ;",
+    "images": 1
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "a) Chứng minh tứ giác ADME là hình chữ nhật.",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "b) Trên tia đối của tia CA lấy điểm N sao cho CN = BD. Chứng minh CD // MN .",
+    "images": 0
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "c) Đường thẳng qua B và song song với DN cắt đường thẳng qua N và song song với AB tại K. Gọi I là giao điểm của DN và MC; P là trung điểm của CK, qua I kẻ đường thẳng song song với AB cắt BK tại Q. Chứng minh: Ba điểm N, P, Q thẳng hàng.",
+    "images": 0
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "Bài 4 (0,5 điểm) Cho x, y là các số thực khác 0 thỏa mãn điều kiện: x 20 2 3 + y 20 2 3 = 2x 10 11 y 10 11 .",
+    "images": 0
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "Tìm giá trị nhỏ nhất của biểu thức Q = 1 - xy",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "------------------- Hết---------------------",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 62,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 64,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 65,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 66,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 67,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 68,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 69,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 70,
+    "tag": "p",
+    "text": "PHÒNG GIÁO DỤC VÀ ĐÀO TẠO HUYỆN HẢI HẬU HƯỚNG DẪN CHẤM KHẢO SÁT HỌC KỲ I NĂM HỌC 2023 - 2024 MÔN TOÁN 8 I. PHẦN TRẮC NGHIỆM (3 điểm) (mỗi câu trả lời đúng cho 0,25 điểm)",
+    "images": 2
+  },
+  {
+    "index": 71,
+    "tag": "p",
+    "text": "Mã đề 1",
+    "images": 0
+  },
+  {
+    "index": 72,
+    "tag": "table",
+    "text": "Câu1 Câu 2 Câu 3 Câu 4 Câu 5 Câu 6 Câu 7 Câu 8 Câu 9 Câu 10 Câu 11 Câu 12 D C B C A D A B D A A D",
+    "images": 0
+  },
+  {
+    "index": 73,
+    "tag": "p",
+    "text": "Mã đề 2",
+    "images": 0
+  },
+  {
+    "index": 74,
+    "tag": "table",
+    "text": "Câu1 Câu 2 Câu 3 Câu 4 Câu 5 Câu 6 Câu 7 Câu 8 Câu 9 Câu 10 Câu 11 Câu 12 A B D A A D D C B C A D",
+    "images": 0
+  },
+  {
+    "index": 75,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 76,
+    "tag": "p",
+    "text": "II. PHẦN TỰ LUẬN (7 điểm)",
+    "images": 0
+  },
+  {
+    "index": 77,
+    "tag": "p",
+    "text": "Bài 1 (2,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 78,
+    "tag": "p",
+    "text": "1) Thu gọn các biểu thức :",
+    "images": 0
+  },
+  {
+    "index": 79,
+    "tag": "table",
+    "text": "a) b) 0,25đ 0,5đ 0,25đ 0,25đ 2) Phân tích đa thức sau thành nhân tử: a) = 3x(x 2 – 2xy + y 2 ) 0, 2 5đ = 3x(x - y) 2 0,25đ b) = (x 3 – 2x 2 y) – (xy 2 – 2y 2 ) 0,25đ = x 2 (x - 2y) – y 2 (x – 2y) 0,25đ = (x - 2y)(x 2 – y 2 ) = (x - 2y)(x – y)(x + y) 0,25 đ",
+    "images": 8
+  },
+  {
+    "index": 80,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 81,
+    "tag": "p",
+    "text": "Bài 2 (1,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 82,
+    "tag": "table",
+    "text": "a) Tìm x biết: (4x - 1)(3 + x) = (12x 3 + 9x 2 - 21x): 3x 12x + 4x 2 – 3 – x = 4x 2 + 3x - 7 0, 2 5đ 8x = - 4 0,25đ x = KL: .............. 0,25đ b ) Cho x + y = 5 và xy = 6. Tính giá trị của biểu thức M = (x – y) 2 – 2x – 2y Ta có M = (x – y) 2 – 2x – 2y = x 2 – 2xy + y 2 – 2x – 2y 0,25đ = (x + y) 2 – 4xy – 2(x + y) 0,25đ = 5 2 – 4.6 – 2.5 = - 9 . KL: ............ 0,25đ",
+    "images": 1
+  },
+  {
+    "index": 83,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 84,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 85,
+    "tag": "p",
+    "text": "Bài 3 (2,5 điểm) Cho ABC vuông cân tại A, trên cạnh BC lấy điểm M (sao cho MB < MC), từ M kẻ MD vuông góc với AB (D thuộc AB) và M E vuông góc với AC ( E thuộc AC).",
+    "images": 1
+  },
+  {
+    "index": 86,
+    "tag": "p",
+    "text": "a) Chứng minh tứ giác ADME là hình chữ nhật.",
+    "images": 0
+  },
+  {
+    "index": 87,
+    "tag": "p",
+    "text": "b) Trên tia đối của tia CA lấy điểm N sao cho CN = BD. Chứng minh CD // MN.",
+    "images": 0
+  },
+  {
+    "index": 88,
+    "tag": "p",
+    "text": "c ) Đường thẳng qua B và song song với DN cắt đường thẳng qua N và song song với AB tại K. Gọi I là giao điểm của DN và MC; P là trung điểm của CK, qua I kẻ đường thẳng song song với AB cắt BK tại Q. Chứng minh: Ba điểm N, P, Q thẳng hàng.",
+    "images": 1
+  },
+  {
+    "index": 89,
+    "tag": "table",
+    "text": "a) Chứng minh tứ giác ADME là hình chữ nhật. + Chỉ ra góc AEM = 90 0 0,25đ Chỉ ra góc A D M = 90 0 0,25đ Chỉ ra góc D A E = 90 0 0,25đ Suy ra tứ giác A D M E là hình chữ nhật 0,25đ b) Trên tia đối của tia CA lấy điểm N sao cho CN = BD. Chứng minh CD // MN. + Ch ứng minh (vì cùng bằng góc ) 0,25đ Suy ra BDM cân tại D DM = DB 0,25đ Mà CN = DB (gt) Suy ra DM = CN 0,25đ Kết hợp với DM // CN (do DM // AC) Suy ra CDMN là hình bình hành (dhnb hình bình hành) CD // MN 0,25đ c) Đường thẳng qua B và song song với DN cắt đường thẳng qua N và song song với AB tại K. Gọi I là giao điểm của DN và MC; P là trung điểm của CK, qua I kẻ đường thẳng song song với AB cắt BK tại Q. Chứng minh: Ba điểm N, P, Q thẳng hàng. + Ch ứng min h được NC = NK (=BD) + Chứng minh được vuông tại C; Q là trung điểm của BK 0,25đ CQ = QK + Khẳng định được NQ là đường trung trực của CK NQ đi qua trung điểm của CK NQ đi qua P Ba điểm N, P, Q thẳng hàng 0,25đ",
+    "images": 10
+  },
+  {
+    "index": 90,
+    "tag": "p",
+    "text": "Bài 4 ( 0 , 5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 91,
+    "tag": "table",
+    "text": "Cho x, y là các số thực khác 0 thỏa mãn điều kiện: x 20 2 3 + y 20 2 3 = 2x 10 11 y 10 11 . Tìm giá trị nhỏ nhất của biểu thức Q = 1 - xy Ta có x 20 2 3 + y 20 2 3 = 2x 10 11 y 10 11 ( x 20 2 3 + y 20 2 3 ) 2 = 4 x 2 0 22 y 2 0 22 (1) Mặt khác ( x 20 2 3 + y 20 2 3 ) 2 4 x 2 0 23 y 2 0 23 (2) Từ (1) và (2) Suy ra 4 x 2 0 22 y 2 0 22 4 x 2 0 23 y 2 0 23 Hay 4 x 2 0 22 y 2 0 22 (1 - xy) 0 Suy ra Q = 1 – xy 0 0,25đ Dấu “=” xảy ra khi và chỉ khi xy = 1 x 2 0 23 y 2 0 23 = 1 Kết hợp với điều kiện đề bài ta có x 2 0 23 y 2 0 23 = 1 và x 20 2 3 + y 20 2 3 = 2 Suy ra x = 1 và y = 1 Vậy GTNN của Q là 0 khi x = y = 1 0,25đ",
+    "images": 6
+  },
+  {
+    "index": 92,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 93,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 94,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 95,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 96,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 97,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 98,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 99,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 100,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 101,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

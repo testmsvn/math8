@@ -1,0 +1,344 @@
+[
+  {
+    "index": 0,
+    "tag": "table",
+    "text": "PHÒNG GIÁO DỤC VÀ ĐÀO TẠO HUYỆN ĐAN PHƯỢNG Họ và tên: ……………………………. Lớp: 8… ĐỀ KIỂM TRA HỌC KỲ II NĂM HỌC 2023 – 2024 Môn: Toán 8 T hời gian: 90 phút",
+    "images": 2
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "I. TRẮC NGHIỆM (2,0 điểm). Học sinh làm bài trực tiếp vào đề kiểm tra.",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "(Hãy khoanh tròn vào chữ cái đứng trước phương án trả lời đúng)",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "Câu 1. Một công ty kinh doanh vât liệu xây dựng có bốn kho hàng, mỗi kho hàng có 50 tấn hàng. Biểu đồ cột kép dưới đây biểu diễn số lượng vật liệu đã xuất bán và số lượng vật liệu còn tồn lại trong kho sau tuần lễ kinh doanh đầu tiên.",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "Tấn hàng",
+    "images": 4
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "Kế toán đã ghi nhầm số liệu của một kho trong biểu đồ cột kép. Theo em kế toán đã ghi nhầm số liệu ở kho nào?",
+    "images": 0
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "A. Kho 4 B. Kho 1 C. Kho 3 D. Kho 2",
+    "images": 0
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "Câu 2. Thống kê tỉ lệ % học sinh lớp 8A chọn môn thể thao yêu thích (mỗi em chọn 1 môn), được cho trong bảng sau:",
+    "images": 0
+  },
+  {
+    "index": 9,
+    "tag": "table",
+    "text": "Môn thể thao Bóng đá Cầu lông Bóng chuyền Bóng bàn Tỉ lệ % 50% 25% 12,5% 12,5%",
+    "images": 0
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "Môn thể thao học sinh lớp yêu thích nhiều nhất là",
+    "images": 1
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "A. Bóng chuyền B. Bóng bàn C. Cầu lông D. Bóng đá",
+    "images": 0
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "Câu 3 . Một hộp đựng 10 tấm thẻ cùng loại, mỗi tấm thẻ được ghi một trong các số hai tấm thẻ khác nhau thì ghi số khác nhau. Rút ngẫu nhiên một tấm thẻ trong hộp. Xác suất để rút được tấm thẻ ghi số nguyên tố là :",
+    "images": 1
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "A . 0,2 B . 0,4 C . 0,5 D. 0,6",
+    "images": 0
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "Câu 4. Nghiệm của phương trình là:",
+    "images": 1
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "A. B. C. D. .",
+    "images": 4
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 5. Phương trình nào sau đây là phương trình bậc nhất một ẩn ?",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "A. B. C. D. .",
+    "images": 4
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "Câu 6. là nghiệm của phương trình",
+    "images": 1
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "A. B. C. D. .",
+    "images": 4
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "Câu 7. theo trường hợp cạnh-góc-cạnh nếu và có:",
+    "images": 2
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "A. B. C. D. .",
+    "images": 4
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "Câu 8. Nếu và có cách viết nào sau đây đúng ?",
+    "images": 3
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "A. B.",
+    "images": 2
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "C. D.",
+    "images": 2
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "II. TỰ LUẬN (8,0 điểm). Học sinh làm bài vào giấy kiểm tra.",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "Bài 1: (1,5 điểm) . Giải các phương trình sau",
+    "images": 0
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "a) b)",
+    "images": 2
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "Bài 2: (2,5 điểm) .",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "1) Một ô tô đi từ Cần Thơ đến Bạc Liêu với vận tốc trung bình là . Lúc tử Bạc Liêu về Cần Thơ vẫn trên cùng tuyến đường, ô tô đi với vận tốc . Vì vậy tổng thời gian cả đi và về hết tất cả 5 giờ. Tính quãng đường mà ô tô đi từ Cần Thơ đến Bạc Liêu ?",
+    "images": 2
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "2) Một hộp chứa các viên bi màu trắng và đen có kích thước và khối lượng như nhau. Mai lấy ra ngẫu nhiên một viên bi từ hộp, xem màu rồi trả lại hộp. Lặp lại thử nghiệm đó 80 lần, Mai thấy có 24 lần lấy được viên bi màu trắng. Hãy tính xác suất thực nghiệm của biến cố \"Lấy được viên bi màu đen\" sau 80 lần thử.",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "Bài 3: ( 0,5 điểm) . Với số liệu được ghi trên hình vẽ bên dưới, tính khoảng cách từ con tàu đến trạm quan trắc đặt tại điểm C.",
+    "images": 1
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "Bài 4: (3 điểm) . Cho tam giác vuông tại , có đường cao",
+    "images": 3
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "a) Chứng minh rằng:",
+    "images": 1
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "b) Gọi lần lượt là trung điểm của và AB, từ kẻ đường thẳng vuông góc với cắt kéo dài tại . Chứng minh rằng: và .",
+    "images": 8
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "c) Gọi là giao điểm của và Chứng minh là trung điểm của",
+    "images": 5
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "Bài 5: (0,5 điểm). Giải phương trình:",
+    "images": 1
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "---------------------------Hết-----------------------",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "HƯỚNG DẪN CHẤM MÔN TOÁN LỚP 8 - HỌC KỲ II",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "NĂM HỌC 2023 – 2024",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "I. TRẮC NGHIỆM: (2 điểm). Mỗi câu trả lời đúng được 0,25 điểm",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 Đáp án A D B A C C D B",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "II. TỰ LUẬN (8 điểm)",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "table",
+    "text": "TT Đáp án Điểm Bài 1: (1,5 điểm) a) KL: 0,25 0,25 0,25 b) KL: 0,25 0,25 0,25 Bài 2 (2,5 điểm) 1) Gọi quãng đường ô tô đi từ Cần Thơ đến Bạc Liêu là Thời gian ô tô đi từ Cần Thơ đến Bạc Liêu là: (giờ) Thời gian ô tô đi từ Bạc Liêu về Cần Thơ là: (giờ) Lập luận để có pt: Giải pt và tìm được: KL: Vậy quãng đường ô tô đi từ Cần Thơ đến Bạc Liêu là: 0,25 0,25 0,25 0,25 0,25 0,25 0,25 0,25 2) Xác suất thực nghiệm của biến cố “Lấy được viên bi màu đen” sau 80 lần thử: 0,5 Bài 3 (0,5 điểm) 1) Học sinh chứng minh được Theo hệ quả của định lý Thales, ta có: Vậy khoảng cách từ con tàu đến trạm quan trắc là 0,25 0,25 Bài 4 (3 điểm) 2 ) Học sinh vẽ hình đúng tới câu a 0,25 a) HS chứng minh được (g-g) 0,75 b) HS chứng minh là đường trung bình của HS chứng minh được (2 cặp cạnh tương ứng) 0,5 0,25 0,5 0,25 c) Gọi K là giao điểm của và (hệ quả của định lý thales) (1) (hệ quả của định lý thales) (2) Từ (1) và (2) mà là trung điểm của 0,25 0,25 Bài 5 (0,5 điểm) Vì Vậy nghiệm của phương trình là 0,25 0,25",
+    "images": 44
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "- Điểm toàn bài làm tròn đến chữ số thập phân thứ nhất.",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "- Học sinh làm cách khác đúng cho điểm tương đương.",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

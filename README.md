@@ -1,46 +1,37 @@
-# Toán 8 · Thi thử
+# Toán 8 — 20 bộ đề mỗi học kì
 
 Website: **https://testmsvn.github.io/math8/**
 
-Ngân hàng **877 câu/bài thuộc 58 đề/mã đề** Toán 8: **Kì 1** có 28 đề/mã đề (372 câu/bài), **Kì 2** có 30 đề từ Word gốc (505 câu/bài). Chuyển học kì bằng nút Kì 1 / Kì 2 ở đầu thư viện. Có hai chế độ Ôn luyện và Thi thử, đồng hồ đếm ngược, lưu/khôi phục bài, đánh dấu câu, xác nhận nộp và tự nộp khi hết giờ. Hỗ trợ điện thoại, máy tính bảng và máy tính.
+Ngân hàng thay thế gồm **40 đề Word kèm hướng dẫn chấm**, **660 câu/bài**:
 
-## Chạy website
+- Kì 1: 20 đề, 303 câu/bài.
+- Kì 2: 20 đề, 357 câu/bài.
+- 450 câu trắc nghiệm chấm tự động theo đáp án nguồn; các phần khác dùng hướng dẫn chấm riêng của từng câu.
 
-Mở đường dẫn GitHub Pages ở trên, hoặc tải `index.html` và mở trực tiếp bằng trình duyệt. Tệp tự chứa dữ liệu, ảnh và font toán học nên có thể dùng ngoại tuyến sau khi tải. Dung lượng khoảng 33 MB.
+Đề mang tên trường/phòng GD&ĐT và được tải từ **THCS.ToanMath.com**, là nguồn đăng lại. Chưa xác minh độc lập đủ 40 bản trên website đơn vị ra đề. Các vấn đề về nhãn câu, ô bảng và ký hiệu nguồn được ghi rõ trong [báo cáo và danh sách 40 nguồn](NGAN_HANG_40_DE.md); không tuyên bố tài liệu đã được chứng nhận đúng tuyệt đối.
 
-Bài làm được lưu trên trình duyệt của học sinh, không gửi lên GitHub hoặc máy chủ chấm thi. Ngân hàng còn các mục cần xác minh; kết quả chờ giáo viên chấm, không tự gán điểm. Trong chế độ Thi thử, giao diện chỉ hiện đáp án sau khi nộp; bản ngoại tuyến vẫn chứa dữ liệu đáp án trong mã nguồn.
+## Sử dụng
 
-## Mã nguồn và kiểm thử
+Chọn **Kì 1** hoặc **Kì 2**, chọn đề, nhập tên/mã học sinh và chọn Ôn luyện hoặc Thi thử. Bài làm tự lưu trên thiết bị, đồng hồ tiếp tục chạy sau khi tải lại trang, tự nộp khi hết giờ. Thi thử chỉ hiện đáp án sau khi nộp.
 
-Xem [hướng dẫn](WEBSITE.md). Mã giao diện trong `web/`; dữ liệu trong `data/`; thư viện KaTeX và giấy phép trong `vendor/`.
+`index.html` nhúng ngân hàng, công thức, hình và các tài nguyên cần để làm bài. Có thể tải file và mở trực tiếp ngoại tuyến. Tệp khoảng 18 MB nên lần mở đầu có thể mất thời gian. Liên kết tải Word/nguồn cần mạng hoặc thư mục dự án đi kèm.
 
-```bash
-python3 -m pip install -r requirements-website.txt
-python3 scripts/build_website.py
-python3 -m pip install playwright
-python3 -m playwright install chromium
-python3 tests/test_website.py
-```
+## Tải tài liệu
 
-Các ảnh trang đề/lời giải được dùng bởi website đã giữ trong repository để tái tạo `index.html`. PDF nguồn và bản Word bàn giao được lưu trong dự án gốc; URL nguồn có trong `data/sources.json`.
+- [20 bộ Kì 1 — Word và hướng dẫn chấm](deliverables/20_de_Ki1_Toan8_Word_HDC.zip)
+- [20 bộ Kì 2 — Word và hướng dẫn chấm](deliverables/20_de_Ki2_Toan8_Word_HDC.zip)
+- [Ngân hàng JSON](data/question-bank.json)
+- [Trang đối chiếu dành cho giáo viên](https://testmsvn.github.io/math8/teacher-review.html)
+- [Kết quả kiểm thử](deliverables/rebuild40-tests.json)
 
-## GitHub Pages
-
-Xuất bản từ nhánh `main`, thư mục `/`. Tệp `.nojekyll` cho phép phục vụ HTML tĩnh trực tiếp.
-
-## 30 đề Word Kì 2
-
-- [Tải 30 DOCX gốc](deliverables/30_de_Ki2_Toan8_Word.zip)
-- [Ngân hàng Kì 2](data/hk2-word/question-bank.json)
-- [Danh mục nguồn và SHA-256](data/hk2-word/sources.json)
-- [Quy trình và báo cáo](HK2_WORD.md)
-
-Công thức MathType, hình và bảng được trích từ Word, không dùng OCR PDF để tạo câu hỏi Kì 2. Một đề hoàn chỉnh được chọn trong mỗi tệp Word; các mã khác được giữ trong tệp gốc. Câu chưa xác minh đáp án tiếp tục chờ giáo viên chấm.
-
-Để xây dựng lại ngân hàng từ bản kết xuất Word đã lưu:
+## Xây dựng và kiểm tra
 
 ```bash
-python3 scripts/build_hk2_word_bank.py
 python3 scripts/build_website.py
-python3 tests/test_hk2_word.py
+python3 scripts/validate.py
+python3 tests/test_rebuild40.py
 ```
+
+Cần Python, các thư viện trong `requirements-website.txt` và Playwright Chromium để kiểm thử trình duyệt. Kết xuất lại Word cần LibreOffice Writer/Math. Xem [quy trình dữ liệu](NGAN_HANG_40_DE.md).
+
+GitHub Pages xuất bản từ nhánh `main`, thư mục gốc `/`. Bài làm lưu ở trình duyệt, không gửi về máy chủ. Ngân hàng mới dùng khóa lưu riêng; không ghi đè bản lưu của ngân hàng cũ.

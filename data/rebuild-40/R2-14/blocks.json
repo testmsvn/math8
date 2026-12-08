@@ -1,0 +1,590 @@
+[
+  {
+    "index": 0,
+    "tag": "table",
+    "text": "UBND HUYỆN VĨNH BẢO P HÒNG GIÁO DỤC VÀ ĐÀO TẠO ĐỀ KIỂM TRA HỌC KỲ II MÔN: TOÁN 8 Năm học 2023 - 2024 (Thời gian làm bài: 90 phút)",
+    "images": 1
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "I . TRẮC NGHIỆM KHÁCH QUAN (3,0 điểm).",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "Học sinh ghi vào bài làm chữ cái đứng trước phương án lựa chọn.",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "Câu 1: Điều kiện của để hàm số là hàm số bậc nhất là",
+    "images": 2
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "Câu 2: Cho hai đường thẳng và đường thẳng Điều kiện của để là",
+    "images": 4
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "Câu 3: Cho bảng dữ liệu có bảng thống kê sau. Lớp nào cung cấp số liệu không hợp lý?",
+    "images": 0
+  },
+  {
+    "index": 8,
+    "tag": "table",
+    "text": "Lớp Sĩ số Số học sinh đăng ký tham quan ngoại khóa 7A 45 35 7B 50 42 7C 48 50 7D 47 30 Tổng 190 157",
+    "images": 0
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "A. lớp 7A B. lớp 7B C. lớp 7C D. lớp 7D",
+    "images": 0
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "Câu 4: Đội văn nghệ khối 8 của trường có 3 bạn nam lớp 8A, 3 bạn nữ lớp 8B, 1 bạn nam lớp 8C và 2 bạn nữ lớp 8C. Chọn ngẫu nhiên một bạn trong đội văn nghệ khối 8 để tham gia tiết mục của trường. Số kết quả có thể là",
+    "images": 0
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "A. 9. B. 3. C. 2. D. 1 .",
+    "images": 0
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "Câu 5: Trong hộp bút của bạn Hoa có 5 bút bi xanh, 3 bút bi đỏ và 2 bút bi đen. Xác suất thực nghiệm của biến cố “ Bạn Hoa lấy một bút bi đỏ ” là",
+    "images": 0
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "A. . B. . C. . D. 1 .",
+    "images": 3
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "Câu 6: Một hộp có 4 tấm thẻ cùng loại được đánh số lần lượt: Chọn ngẫu nhiên một thẻ từ hộp, xác suất thực nghiệm của biến cố “Rút được tấm thẻ ghi số 2” là",
+    "images": 1
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "A. . B. . C. . D. 1.",
+    "images": 3
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "Câu 7: Đẳng thức nào sau đây là đúng ?",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "A. . B. .",
+    "images": 2
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "C. . D. .",
+    "images": 2
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "Câu 8: Điều kiện để phân thức xác định là",
+    "images": 1
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "Câu 9: Tính giá trị của biểu thức sau với",
+    "images": 2
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "A. . B. . C. . D.",
+    "images": 4
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "Câu 10: Thực hiện phép tính",
+    "images": 1
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "A. . B. . C. . D.",
+    "images": 4
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "Câu 11: Cho tam giác vuông tại có và . Tính",
+    "images": 5
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "A. . B. . C. . D.",
+    "images": 4
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "Câu 12: Cho tam giác có 3 cạnh Cho lần lượt là trung điểm . Độ dài của bằng",
+    "images": 5
+  },
+  {
+    "index": 30,
+    "tag": "p",
+    "text": "A. . B. . C. . D.",
+    "images": 4
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "Câu 13: Cho tam giác MNP có MI là tia phân giác. Đẳng thức nào sau đây là đúng?",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "Câu 14:",
+    "images": 0
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "Cho có Độ dài là:",
+    "images": 3
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "A. 16cm B. 4cm C. 14cm D. Đáp án khác.",
+    "images": 0
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "Câu 15: Cho hình vẽ sau",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "Có bao nhiêu cặp hình đồng dạng trong hình trên?",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "A. 1 cặp; B. 2 cặp; C. 3 cặp; D. 4 cặp.",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "I I. TỰ LUẬN (7,0 điểm).",
+    "images": 0
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "Bài 1. (1,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "1. Giải phương trình",
+    "images": 1
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "2. Một hình chữ nhật có chu vi bằng . Nếu tăng chiều dài thêm và giảm chiều rộng đi thì diện tích hình chữ nhật tăng thêm . Tính các kích thước của hình chữ nhật.",
+    "images": 4
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "Bài 2. (1,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "1. Cho bảng thống kê số học sinh nghỉ học trong tuần của một trường THCS",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "table",
+    "text": "Thứ 2 3 4 5 6 Số học sinh 18 10 9 12 14",
+    "images": 0
+  },
+  {
+    "index": 48,
+    "tag": "p",
+    "text": "Dùng biểu đồ cột để biểu diễn dữ liệu trên bảng thống kê trên.",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "2. Ông An theo dõi và thống kê số cuộc gọi điện thoại đến cho ông trong 1 ngày. Sau 60 ngày theo dõi, kết quả thu được như sau:",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "table",
+    "text": "Số cuộc điện thoại gọi đến trong một ngày 0 1 2 3 4 5 6 7 8 Số ngày 6 9 15 10 5 6 4 2 3",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "Gọi A là biến cố \"Trong một ngày ông An không nhận được cuộc gọi nào \".",
+    "images": 0
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "Gọi B là biến cố \"Trong một ngày ông An nhận được nhiều hơn 6 cuộc gọi\".",
+    "images": 0
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "a ) Tính xác suất biến cố A.",
+    "images": 1
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "b) Hỏi trong 60 ngày có bao nhiêu ngày biến cố B xuất hiện?",
+    "images": 0
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "Bài 3. (0,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "Một khối rubik có dạng hình chóp tam giác đều với diện tích đáy là và thể tích của khối đó là . Tính chiều cao của khối rubik đó.",
+    "images": 2
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "Bài 4. (2,5 điểm)",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "Cho tam giác vuông tại , đường cao .",
+    "images": 3
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "a) Chứng minh .",
+    "images": 1
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "b) Kẻ đường phân giác của tam giác . Biết Tính độ dài .",
+    "images": 6
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "c) Từ kẻ đường thẳng vuông góc với đường thẳng tại và cắt đường thẳng tại Trên đoạn thẳng lấy điểm sao cho . Chứng minh: .",
+    "images": 9
+  },
+  {
+    "index": 62,
+    "tag": "p",
+    "text": "Bài 5. (1,0 điểm)",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "a) Cho . Chứng minh",
+    "images": 2
+  },
+  {
+    "index": 64,
+    "tag": "p",
+    "text": "b) Cho . Tính giá trị của biểu thức",
+    "images": 1
+  },
+  {
+    "index": 65,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 66,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 67,
+    "tag": "p",
+    "text": "----------- Hết ------------",
+    "images": 0
+  },
+  {
+    "index": 68,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 69,
+    "tag": "p",
+    "text": "Họ và tên thí sinh:................................................. Số báo danh: ...................................................",
+    "images": 0
+  },
+  {
+    "index": 70,
+    "tag": "p",
+    "text": "Họ và tên giám thị 1: ............................................ Giám thị 2: ....................................................",
+    "images": 0
+  },
+  {
+    "index": 71,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 72,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 73,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 74,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 75,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 76,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 77,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 78,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 79,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 80,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 81,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 82,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 83,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 84,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 85,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 86,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 87,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 88,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 89,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 90,
+    "tag": "table",
+    "text": "UBND HUYỆN VĨNH BẢO PHÒNG GIÁO DỤC VÀ ĐÀO TẠO ĐÁP ÁN – BIỂU ĐIỂM KIỂM TRA HỌC KỲ II MÔN: TOÁN 8 Năm học 2023 - 2024",
+    "images": 1
+  },
+  {
+    "index": 91,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 92,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 Đáp án A B C A B B D B D A C B D B C",
+    "images": 0
+  },
+  {
+    "index": 93,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 94,
+    "tag": "table",
+    "text": "Bài Lời giải cần đạt Điểm Bài 1 (1,5 điểm) 1. 0,25 Vậy phương trình có nghiệm 0,25 2. Nửa chu vi của hình chữ nhật là: . Gọi chiều dài của hình chữ nhật là . Điều kiện 0,25 Chiều rộng của hình chữ nhật là . Diện tích của hình chữ nhật là Chiều dài của hình chữ nhật sau khi tăng là . Chiều rộng của hình chữ nhật sau khi giảm là: . Diện tích của hình chữ nhật lúc sau là: Theo đề bài, ta có phương trình: 0,25 (thỏa mãn) 0,25 Chiều rộng của hình chữ nhật là . Vậy chiều dài và chiều rộng của hình chữ nhật lần lượt là và . 0,25 Bài 2 (1,5 điểm) 1. Số học sinh nghỉ học trong tuần 0,5 2. a) Số ngày theo dõi là 60 0,25 Xác suất xuất hiện biến cố A là 0,25 b) Trong 60 ngày có 2 ngày ông An nhận được 7 cuộc gọi, 3 ngày ông An nhận được 8 cuộc gọi. Do đó, có 5 ngày ông An nhận được nhiều hơn 6 cuộc gọi. 0,25 Vậy trong 60 ngày theo dõi có 5 ngày biến cố B xuất hiện. 0,25 Bài 3 (0,5 điểm) Thể tích hình chóp tam giác đều là: . 0,25 Chiều cao của khối rubik là: . Vậy chiều cao của khối rubik là . 0,25 Bài 4 (2,5 điểm) Vẽ hình 0,25 a) Xét và có: ; Do đó . 0,25 Suy ra hay (đpcm) 0,25 b) Áp dụng định lý Pythagore vào tam giác vuông tại có: . Áp dụng tính chất đường phân giác với là đường phân giác của nên hay . 0,25 Lại có 0,25 c) Ta có nên suy ra • Xét và có: ; . Do đó . Suy ra hay (2) Từ (1) và (2) suy ra hay 0,25 Xét và có ; . Do đó . Suy ra ( h ai góc tương ứng) Mà n ên . Do đó (đpcm). 0,25 Bài 5 (1,0 điểm) a) 0,25 Ta thấy 0,25 b) Ta có Từ phần a) suy ra 0,25 0,25",
+    "images": 84
+  },
+  {
+    "index": 95,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 96,
+    "tag": "p",
+    "text": "Chú ý: HS làm cách khác đúng vẫn cho điểm tối đa.",
+    "images": 0
+  },
+  {
+    "index": 97,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "sources": 40,
+  "term1_exams": 20,
+  "term2_exams": 20,
+  "questions": 660,
+  "auto_graded_mc": 450,
+  "checks": [
+    "Word signatures and SHA256",
+    "40 complete 10-point papers",
+    "Question-specific marking guides",
+    "Exact MC correct/wrong/blank scoring; essays never auto-scored",
+    "Offline rendering of all questions and guides",
+    "Save/reload preserves answers and deadline",
+    "Practice feedback, exam submission, expiry auto-submission",
+    "Mobile layout without horizontal overflow"
+  ]
+}

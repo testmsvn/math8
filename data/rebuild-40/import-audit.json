@@ -1,0 +1,341 @@
+{
+  "exams": [
+    {
+      "id": "R1-03",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-06",
+      "questions": 21,
+      "mc": 16,
+      "keys": 16,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-08",
+      "questions": 12,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R1-09",
+      "questions": 16,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R1-10",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-11",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-12",
+      "questions": 20,
+      "mc": 16,
+      "keys": 16,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R1-13",
+      "questions": 6,
+      "mc": 0,
+      "keys": 0,
+      "points": 10.0,
+      "guides": 6
+    },
+    {
+      "id": "R1-14",
+      "questions": 13,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-16",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-18",
+      "questions": 17,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 9
+    },
+    {
+      "id": "R1-19",
+      "questions": 16,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 8
+    },
+    {
+      "id": "R1-20",
+      "questions": 13,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-22",
+      "questions": 13,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-23",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-25",
+      "questions": 6,
+      "mc": 0,
+      "keys": 0,
+      "points": 10.0,
+      "guides": 6
+    },
+    {
+      "id": "R1-27",
+      "questions": 16,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R1-28",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R1-30",
+      "questions": 18,
+      "mc": 14,
+      "keys": 14,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R1-32",
+      "questions": 14,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 6
+    },
+    {
+      "id": "R2-01",
+      "questions": 16,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R2-02",
+      "questions": 18,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 6
+    },
+    {
+      "id": "R2-03",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-04",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-05",
+      "questions": 29,
+      "mc": 25,
+      "keys": 25,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R2-06",
+      "questions": 29,
+      "mc": 25,
+      "keys": 31,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R2-07",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-09",
+      "questions": 13,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-10",
+      "questions": 16,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 4
+    },
+    {
+      "id": "R2-12",
+      "questions": 13,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-13",
+      "questions": 13,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-14",
+      "questions": 20,
+      "mc": 15,
+      "keys": 15,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-18",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-29",
+      "questions": 18,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 6
+    },
+    {
+      "id": "R2-20",
+      "questions": 20,
+      "mc": 15,
+      "keys": 15,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-21",
+      "questions": 14,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 6
+    },
+    {
+      "id": "R2-22",
+      "questions": 13,
+      "mc": 8,
+      "keys": 8,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-26",
+      "questions": 17,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 5
+    },
+    {
+      "id": "R2-27",
+      "questions": 22,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 10
+    },
+    {
+      "id": "R2-28",
+      "questions": 18,
+      "mc": 12,
+      "keys": 12,
+      "points": 10.0,
+      "guides": 6
+    }
+  ],
+  "errors": [],
+  "excluded": {
+    "R2-19": "Question 2/3 scores disagree with the marking-guide headings.",
+    "R1-01": "Not selected: source solution has inconsistent signs in graph discussion.",
+    "R1-02": "Alternative textbook variant substantially overlaps R1-03.",
+    "R1-04": "Printed question scores sum to 9.5, inconsistent with a 10-point paper.",
+    "R1-07": "Marking guide factors x²-y²+2x-2y with the wrong sign.",
+    "R1-15": "Printed question scores sum to 10.5.",
+    "R1-17": "Question 13 is a table-completion task but the marking table gives an A-D key.",
+    "R1-21": "No marking guide in the downloaded Word file.",
+    "R1-24": "Marking headings disagree with paper scores; a factorization is incorrect.",
+    "R1-26": "Marking guide MC section says 5 points / 0.33 per item, while paper says 3.",
+    "R2-11": "Two versions of question 17 appear in the same main paper.",
+    "R2-15": "No marking guide in the downloaded Word file.",
+    "R2-16": "Several marking-guide subscore headings disagree with row totals.",
+    "R2-23": "MC section says 3 points but contains 16 questions at 0.25; essay headings also disagree."
+  }
+}

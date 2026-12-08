@@ -1,0 +1,1238 @@
+[
+  {
+    "index": 0,
+    "tag": "p",
+    "text": "UBND QUẬN LONG BIÊN",
+    "images": 0
+  },
+  {
+    "index": 1,
+    "tag": "p",
+    "text": "TRƯỜNG THCS NGÔ GIA TỰ",
+    "images": 0
+  },
+  {
+    "index": 2,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 3,
+    "tag": "p",
+    "text": "MA TRẬN, BẢN ĐẶC TẢ ĐỀ KIỂM TRA CUỐI HỌC KÌ I",
+    "images": 0
+  },
+  {
+    "index": 4,
+    "tag": "p",
+    "text": "MÔN: TOÁN LỚP 8 – THỜI GIAN: 90 PHÚT",
+    "images": 0
+  },
+  {
+    "index": 5,
+    "tag": "p",
+    "text": "NĂM HỌC 2023 – 2024",
+    "images": 0
+  },
+  {
+    "index": 6,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 7,
+    "tag": "p",
+    "text": "I. MỤC TIÊU",
+    "images": 0
+  },
+  {
+    "index": 8,
+    "tag": "p",
+    "text": "1. Về k iến thức : HS được kiểm tra các kiến thức về:",
+    "images": 0
+  },
+  {
+    "index": 9,
+    "tag": "p",
+    "text": "- Phân thức đại số, các phép tính về phân thức đại số",
+    "images": 0
+  },
+  {
+    "index": 10,
+    "tag": "p",
+    "text": "- Định lý Phthagore",
+    "images": 0
+  },
+  {
+    "index": 11,
+    "tag": "p",
+    "text": "- Các tứ giác đặc biệt: Hình thang, hình thang cân, hình bình hành, hình chữ nhật, hình thoi, hình vuông",
+    "images": 0
+  },
+  {
+    "index": 12,
+    "tag": "p",
+    "text": "2. Về năng lực",
+    "images": 0
+  },
+  {
+    "index": 13,
+    "tag": "p",
+    "text": "- HS áp dụng được các kiến thức đã học vào làm các dạng bài tập thực hiện phép tính, rút gọn biểu thức, tính giá trị của biểu thức",
+    "images": 0
+  },
+  {
+    "index": 14,
+    "tag": "p",
+    "text": "- HS biết áp dụng định lý Pythagore để giải quyết các bài toán thực tế.",
+    "images": 0
+  },
+  {
+    "index": 15,
+    "tag": "p",
+    "text": "- HS có năng lực vận dụng định nghĩa, tính chất, dấu hiệu nhận biết các hình tứ giác đặc biệt vào chứng minh các yếu tố hình học.",
+    "images": 0
+  },
+  {
+    "index": 16,
+    "tag": "p",
+    "text": "3 . Về phẩm chất",
+    "images": 0
+  },
+  {
+    "index": 17,
+    "tag": "p",
+    "text": "- Chăm chỉ: ôn tập đầy đủ nội dung các kiến thức đã học.",
+    "images": 0
+  },
+  {
+    "index": 18,
+    "tag": "p",
+    "text": "- Trung thực: nghiêm túc thực hiện nội quy khi làm bài.",
+    "images": 0
+  },
+  {
+    "index": 19,
+    "tag": "p",
+    "text": "- Trách nhiệm: làm bài hết khả năng, cố gắng phát huy sự tìm tòi sáng tạo .",
+    "images": 0
+  },
+  {
+    "index": 20,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 21,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 22,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 23,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 24,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 25,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 26,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 27,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 28,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 29,
+    "tag": "p",
+    "text": "II. MA TRẬN ĐỀ KIỂM TRA",
+    "images": 0
+  },
+  {
+    "index": 30,
+    "tag": "table",
+    "text": "TT Chương/ chủ đề Nội dung/đơn vị kiến thức Mức độ nhận thức Tổng % tổng điểm Nhận biết Thông hiểu Vận dụng Vận dụng cao Số câu hỏi TN TL TN TL TN TL TN TL TN TL 1 Chương II: Phân thức đại số Phân thức đại số 6 1,5đ 1 0,25đ 1 0,5đ 6 2 20% (2,25 điểm) Các phép tính với phân thức đại số 3 0,75đ 1 0,5đ 2 1,5 1 0,75đ 1 0,5đ 3 5 40% (4 điểm) 2 Chương V: Định lí Pythagore. Tứ giác Định lí Pythagore 1 0,5đ 0 1 5% (0,5 điểm) Hình thang cân, hình bình hành, hình chữ nhật, hình thoi 3 0,75đ 1 0,25đ 1 1đ 1 0,75đ 1 0,5đ 3 4 32,5% (3,25 điểm) Tổng 12 3 đ 3 1đ 4 3đ 0 3 2 đ 0 2 1 đ 12 3 đ 12 7 đ Tỉ lệ % điểm 40% 30% 20% 10% 5 0% 50% 100%",
+    "images": 0
+  },
+  {
+    "index": 31,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 32,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 33,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 34,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 35,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 36,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 37,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 38,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 39,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 40,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 41,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 42,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 43,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 44,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 45,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 46,
+    "tag": "p",
+    "text": "III. BẢN ĐẶC TẢ ĐỀ KIỂM TRA",
+    "images": 0
+  },
+  {
+    "index": 47,
+    "tag": "table",
+    "text": "Chủ đề Nội dung Mức độ đánh giá Số câu hỏi theo mức độ nhận thức Nhận biết Thông hiểu Vận dụng Vận dụng cao Chương II: Phân thức đại số Phân thức đại số Nhận biết Nhận biết được tử thức của một phân thức đại số Nhận biết phân thức bằng nhau, phân thức rút gọn Nhận biết giá trị của một phân thức đại số Thông hiểu: HS hiểu điều kiện xác định của phân thức đại số Hiểu cách tính giá trị của phân thức đại số 6(TN) 1(TL) 1(TL) Các phép tính với phân thức đại số Nhận biết Nhận biết được phân thức nghịch đảo, kết quả các phép tính với phân thức đại số Thông hiểu: Hiểu được cách cộng, trừ, nhân, chia phân thức thức đại số Vận dụng: Biết vận dụng tính chất phép nhân phân thức để tính nhanh biểu thức Vận dụng cao: Vận dụng các phép toán với phân thức đại số để tính giá trị biểu thức, chứng minh giá trị biểu thức không phụ thuộc vào biến 3(TN) 1(TL) 2(TL) 1(TL) 1(TL) Chương V: Định lí Pythagore. Tứ giác Định lí Pythagore Vận dụng: HS vận dụng hệ thức của định lí Pythagore để tính toán giải quyết bài toán thực tế 1 (TL) Hình thang cân, hình bình hành, hình chữ nhật, hình thoi Nhận biết: Nhận biết định nghĩa, tính chất, dấu hiệu nhận biết các hình. Vẽ hình theo đề bài Thông hiểu: HS hiểu cách chứng minh một tứ giác là hình chữ nhật Vận dụng: HS vận dụng lý thuyết để chứng minh tứ giác là hình bình hành Vận dụng cao: HS vận dụng lý thuyết để chứng minh một tứ giác là hình thoi có sử dụng nhiều yếu tố hình học 3(TN) 1(TL) 1(TL) 1(TL) 1(TL) TỔNG 12TN 3TL 4 TL 3 TL 2 TL TỈ LỆ % ĐIỂM 40% 30% 20% 10%",
+    "images": 0
+  },
+  {
+    "index": 48,
+    "tag": "table",
+    "text": "UBND QUẬN LONG BIÊN TRƯỜNG THCS NGÔ GIA TỰ -------------------- (Đề thi có 02 trang) ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2023 - 2024 MÔN: TOÁN LỚP 8 Thời gian làm bài: 90 phút (không kể thời gian phát đề) Đề số 2",
+    "images": 0
+  },
+  {
+    "index": 49,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 50,
+    "tag": "p",
+    "text": "I. PHẦN TRẮC NGHIỆM (3 điểm). Em hãy ghi lại chữ cái đứng trước câu trả lời đúng.",
+    "images": 0
+  },
+  {
+    "index": 51,
+    "tag": "p",
+    "text": "Câu 1. Phân thức không bằng phân thức nào sau đây:",
+    "images": 1
+  },
+  {
+    "index": 52,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 53,
+    "tag": "p",
+    "text": "Câu 2. Rút gọn các phân thức sau",
+    "images": 1
+  },
+  {
+    "index": 54,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 55,
+    "tag": "p",
+    "text": "Câu 3. Điều kiện xác định của phân thức là:",
+    "images": 1
+  },
+  {
+    "index": 56,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 57,
+    "tag": "p",
+    "text": "Câu 4. Chọn khẳng định đúng: Hình chữ nhật có",
+    "images": 0
+  },
+  {
+    "index": 58,
+    "tag": "p",
+    "text": "A. Hai đường chéo là phân giác các góc của hình chữ nhật.",
+    "images": 0
+  },
+  {
+    "index": 59,
+    "tag": "p",
+    "text": "B. Các cạnh kề bằng nhau.",
+    "images": 0
+  },
+  {
+    "index": 60,
+    "tag": "p",
+    "text": "C. Hai đường chéo vuông góc với nhau",
+    "images": 0
+  },
+  {
+    "index": 61,
+    "tag": "p",
+    "text": "D. Hai đường chéo bằng nhau.",
+    "images": 0
+  },
+  {
+    "index": 62,
+    "tag": "p",
+    "text": "Câu 5. Phát biểu nào sau đây sai ?",
+    "images": 0
+  },
+  {
+    "index": 63,
+    "tag": "p",
+    "text": "A. Tứ giác có hai cặp góc đối bằng nhau là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 64,
+    "tag": "p",
+    "text": "B. Tứ giác có hai cặp cạnh đối song song là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 65,
+    "tag": "p",
+    "text": "C. Tứ giác có hai cặp cạnh bằng nhau là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 66,
+    "tag": "p",
+    "text": "D. Tứ giác có hai đường chéo cắt nhau tại trung điểm mỗi đường là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 67,
+    "tag": "p",
+    "text": "Câu 6. Tính giá trị của phân thức với tại",
+    "images": 3
+  },
+  {
+    "index": 68,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 69,
+    "tag": "p",
+    "text": "Câu 7. Phân thức nghịch đảo của phân thức là phân thức:",
+    "images": 1
+  },
+  {
+    "index": 70,
+    "tag": "p",
+    "text": "A. B. C. D .",
+    "images": 4
+  },
+  {
+    "index": 71,
+    "tag": "p",
+    "text": "Câu 8. Chọn khẳng định sai : Trong một hình thoi",
+    "images": 0
+  },
+  {
+    "index": 72,
+    "tag": "p",
+    "text": "A. Các góc kề một cạnh bằng nhau",
+    "images": 0
+  },
+  {
+    "index": 73,
+    "tag": "p",
+    "text": "B. Các góc đối bằng nhau",
+    "images": 0
+  },
+  {
+    "index": 74,
+    "tag": "p",
+    "text": "C. Hai đường chéo vuông góc với nhau",
+    "images": 0
+  },
+  {
+    "index": 75,
+    "tag": "p",
+    "text": "D. Hai đường chéo cắt nhau tại trung điểm mỗi đường .",
+    "images": 0
+  },
+  {
+    "index": 76,
+    "tag": "p",
+    "text": "Câu 9. Thực hiện các phép tính sau: , ta được kết quả là:",
+    "images": 1
+  },
+  {
+    "index": 77,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 78,
+    "tag": "p",
+    "text": "Câu 10. Thực hiện các phép tính , ta được kết quả là:",
+    "images": 1
+  },
+  {
+    "index": 79,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 80,
+    "tag": "p",
+    "text": "Câu 11. Mẫu thức của phân thức là:",
+    "images": 1
+  },
+  {
+    "index": 81,
+    "tag": "p",
+    "text": "A. B. 7x C. D.",
+    "images": 3
+  },
+  {
+    "index": 82,
+    "tag": "p",
+    "text": "Câu 12. Trong những biểu thức sau biểu thức nào không là phân thức đại số",
+    "images": 0
+  },
+  {
+    "index": 83,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 84,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 85,
+    "tag": "p",
+    "text": "II. PHẦN TỰ LUẬN ( 7 điểm ).",
+    "images": 0
+  },
+  {
+    "index": 86,
+    "tag": "p",
+    "text": "Câu 1. (2 điểm). Thực hiện phép tính:",
+    "images": 0
+  },
+  {
+    "index": 87,
+    "tag": "table",
+    "text": "",
+    "images": 3
+  },
+  {
+    "index": 88,
+    "tag": "p",
+    "text": "Câu 2. (1,5 điểm) Cho biểu thức :",
+    "images": 1
+  },
+  {
+    "index": 89,
+    "tag": "p",
+    "text": "a / Viết điều kiện xác định của biểu thức A.",
+    "images": 1
+  },
+  {
+    "index": 90,
+    "tag": "p",
+    "text": "b/ Rút gọn A.",
+    "images": 0
+  },
+  {
+    "index": 91,
+    "tag": "p",
+    "text": "c/Tính giá trị của biểu thức A khi .",
+    "images": 1
+  },
+  {
+    "index": 92,
+    "tag": "p",
+    "text": "Câu 3: (0,5 điểm). Toán thực tế .",
+    "images": 0
+  },
+  {
+    "index": 93,
+    "tag": "p",
+    "text": "Nhà bạn A n (vị trí A trên hình vẽ) cách nhà bạn Châu (vị trí C trên hình vẽ) 40 m và cách nhà bạn B ình (vị trí B trên hình vẽ) 30 m. Biết rằng 3 vị trí: nhà A n , nhà B ình và nhà C hâu là 3 đỉnh của một tam giác vuông (xem hình vẽ). Hãy tính khoảng cách từ nhà B ình đến nhà C hâu",
+    "images": 0
+  },
+  {
+    "index": 94,
+    "tag": "p",
+    "text": "Câu 4. (2,5 điểm). Cho tam giác ABC vuông tại A. Gọi I là trung điểm của BC. Kẻ IE vuông góc với AB, IF vuông góc với AC ( )",
+    "images": 1
+  },
+  {
+    "index": 95,
+    "tag": "p",
+    "text": "Chứng minh tứ giác AEIF là hình chữ nhật.",
+    "images": 0
+  },
+  {
+    "index": 96,
+    "tag": "p",
+    "text": "Tứ giác EFCI là hình gì? Vì sao?",
+    "images": 0
+  },
+  {
+    "index": 97,
+    "tag": "p",
+    "text": "c) Trên tia IE lấy điểm G sao cho E là trung điểm của IG. Chứng minh tứ giác AIBG là hình thoi.",
+    "images": 0
+  },
+  {
+    "index": 98,
+    "tag": "p",
+    "text": "Câu 5. (0,5 điểm) Cho a; b; c đôi một khác nhau.",
+    "images": 0
+  },
+  {
+    "index": 99,
+    "tag": "p",
+    "text": "Chứng minh rằng giá trị của biểu thức Q không phụ thuộc vào a, b, c.",
+    "images": 0
+  },
+  {
+    "index": 100,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 101,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 102,
+    "tag": "p",
+    "text": "------ HẾT ------",
+    "images": 0
+  },
+  {
+    "index": 103,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 104,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 105,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 106,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 107,
+    "tag": "p",
+    "text": "ĐÁP ÁN VÀ BIỂU ĐIỂM ĐỀ 2",
+    "images": 0
+  },
+  {
+    "index": 108,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 109,
+    "tag": "p",
+    "text": "I. PHẦN TRẮC NGHIỆM (3 điểm).",
+    "images": 0
+  },
+  {
+    "index": 110,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đáp án A B A D C D B A C A D B",
+    "images": 0
+  },
+  {
+    "index": 111,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 112,
+    "tag": "p",
+    "text": "II. PHẦN TỰ LUẬN (7 điểm)",
+    "images": 0
+  },
+  {
+    "index": 113,
+    "tag": "table",
+    "text": "Bài Hướng dẫn Điểm Câu 1 (2 điểm) a) 0,5 b) 0,5 0,25 c) 0,25 0,25 0,25 Câu 2 (1,5 điểm) Biểu thức a) ĐKXĐ 0,25 b) 0,25 0,25 0,25 c) 0,25 0,25 Câu 3: (0,5 điểm) Toán thực tế . Tam giác ABC vuông tại A nên ta có: BC 2 = AB 2 + AC 2 (Định lí Phythagore) BC 2 = 30 2 + 40 2 BC = 50 Vậy khoảng cách từ nhà bạn Bình đến nhà bạn Châu là 50m 0,25 0,25 Câu 4 (2,5 điểm) Vẽ hình đúng đến câu a 0,25 Tứ giác AEIF có: suy ra AEIF là hình chữ nhật 0,25 0,25 0,25 0,25 -Chứng minh được E I = CF -Chứng minh được EI // CF -Suy ra được: Tứ giác EFCI là hình bình hành. 0,25 0,25 0,25 – Chỉ ra tại E (gt), E là trung điểm của GI => AB là trung trực của GI => AG = AI; BG = BI (1) -Tam giác vuông tại A có AI là trung tuyến => AI = IB = IC (2) - Từ (1) & (2) suy ra AG = AI = BG = BI - Suy ra được tứ giác AIBG là hình thoi. 0,25 0,25 Câu 4 (0,5 điểm) Vậy giá trị của biểu thức Q không phụ thuộc vào a, b, c 0,25 0,25",
+    "images": 20
+  },
+  {
+    "index": 114,
+    "tag": "p",
+    "text": "Ghi chú: HS làm cách khác đúng cho điểm tương đương.",
+    "images": 0
+  },
+  {
+    "index": 115,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 116,
+    "tag": "p",
+    "text": "GV RA ĐỀ TỔ TRƯỞNG DUYỆT KT. HIỆU TRƯỞNG",
+    "images": 0
+  },
+  {
+    "index": 117,
+    "tag": "p",
+    "text": "PHÓ HIỆU TRƯỞNG",
+    "images": 0
+  },
+  {
+    "index": 118,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 119,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 120,
+    "tag": "p",
+    "text": "Trần Thị Phượng Phạm Anh Tú Nguyễn Thị Song Đăng",
+    "images": 0
+  },
+  {
+    "index": 121,
+    "tag": "table",
+    "text": "UBND QUẬN LONG BIÊN TRƯỜNG THCS NGÔ GIA TỰ -------------------- (Đề thi có 02 trang) ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2023 - 2024 MÔN: TOÁN LỚP 8 Thời gian làm bài: 90 phút (không kể thời gian phát đề) Đề số 3",
+    "images": 0
+  },
+  {
+    "index": 122,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 123,
+    "tag": "p",
+    "text": "I. PHẦN TRẮC NGHIỆM (3 điểm). Em hãy ghi lại chữ cái đứng trước câu trả lời đúng.",
+    "images": 0
+  },
+  {
+    "index": 124,
+    "tag": "p",
+    "text": "Câu 1. Phân thức không bằng phân thức nào sau đây:",
+    "images": 1
+  },
+  {
+    "index": 125,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 126,
+    "tag": "p",
+    "text": "Câu 2. Rút gọn các phân thức sau",
+    "images": 1
+  },
+  {
+    "index": 127,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 128,
+    "tag": "p",
+    "text": "Câu 3. Điều kiện xác định của phân thức là:",
+    "images": 1
+  },
+  {
+    "index": 129,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 130,
+    "tag": "p",
+    "text": "Câu 4. Chọn khẳng định đúng: Hình chữ nhật có",
+    "images": 0
+  },
+  {
+    "index": 131,
+    "tag": "p",
+    "text": "A. Hai đường chéo là phân giác các góc của hình chữ nhật.",
+    "images": 0
+  },
+  {
+    "index": 132,
+    "tag": "p",
+    "text": "B. Bốn cạnh bằng nhau.",
+    "images": 0
+  },
+  {
+    "index": 133,
+    "tag": "p",
+    "text": "C. Hai đường chéo vuông góc với nhau",
+    "images": 0
+  },
+  {
+    "index": 134,
+    "tag": "p",
+    "text": "D. Hai đường chéo bằng nhau.",
+    "images": 0
+  },
+  {
+    "index": 135,
+    "tag": "p",
+    "text": "Câu 5. Phát biểu nào sau đây sai ?",
+    "images": 0
+  },
+  {
+    "index": 136,
+    "tag": "p",
+    "text": "A. Tứ giác có hai cặp góc đối bằng nhau là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 137,
+    "tag": "p",
+    "text": "B. Tứ giác có hai cặp cạnh đối song song là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 138,
+    "tag": "p",
+    "text": "C. Tứ giác có hai cặp cạnh bằng nhau là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 139,
+    "tag": "p",
+    "text": "D. Tứ giác có hai đường chéo cắt nhau tại trung điểm mỗi đường là hình bình hành",
+    "images": 0
+  },
+  {
+    "index": 140,
+    "tag": "p",
+    "text": "Câu 6. Tính giá trị của phân thức với tại",
+    "images": 3
+  },
+  {
+    "index": 141,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 142,
+    "tag": "p",
+    "text": "Câu 7. Phân thức nghịch đảo của phân thức là phân thức:",
+    "images": 1
+  },
+  {
+    "index": 143,
+    "tag": "p",
+    "text": "A. B. C. D .",
+    "images": 4
+  },
+  {
+    "index": 144,
+    "tag": "p",
+    "text": "Câu 8. Chọn khẳng định sai : Trong một hình thoi",
+    "images": 0
+  },
+  {
+    "index": 145,
+    "tag": "p",
+    "text": "A. Hai đường chéo bằng nhau",
+    "images": 0
+  },
+  {
+    "index": 146,
+    "tag": "p",
+    "text": "B. Các góc đối bằng nhau",
+    "images": 0
+  },
+  {
+    "index": 147,
+    "tag": "p",
+    "text": "C. Hai đường chéo vuông góc với nhau",
+    "images": 0
+  },
+  {
+    "index": 148,
+    "tag": "p",
+    "text": "D. Hai đường chéo cắt nhau tại trung điểm mỗi đường .",
+    "images": 0
+  },
+  {
+    "index": 149,
+    "tag": "p",
+    "text": "Câu 9. Thực hiện các phép tính sau: , ta được kết quả là:",
+    "images": 1
+  },
+  {
+    "index": 150,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 151,
+    "tag": "p",
+    "text": "Câu 10. Thực hiện các phép tính , ta được kết quả là:",
+    "images": 1
+  },
+  {
+    "index": 152,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 153,
+    "tag": "p",
+    "text": "Câu 11. Mẫu thức của phân thức là:",
+    "images": 1
+  },
+  {
+    "index": 154,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 155,
+    "tag": "p",
+    "text": "Câu 12. Trong những biểu thức sau biểu thức nào không là phân thức đại số",
+    "images": 0
+  },
+  {
+    "index": 156,
+    "tag": "p",
+    "text": "A. B. C. D.",
+    "images": 4
+  },
+  {
+    "index": 157,
+    "tag": "p",
+    "text": "II. PHẦN TỰ LUẬN ( 7 điểm ).",
+    "images": 0
+  },
+  {
+    "index": 158,
+    "tag": "p",
+    "text": "Câu 1. (2 điểm). Thực hiện phép tính:",
+    "images": 0
+  },
+  {
+    "index": 159,
+    "tag": "table",
+    "text": "",
+    "images": 3
+  },
+  {
+    "index": 160,
+    "tag": "p",
+    "text": "Câu 2. (1,5 điểm) Cho biểu thức :",
+    "images": 1
+  },
+  {
+    "index": 161,
+    "tag": "p",
+    "text": "a/ Viết điều kiện xác định của biểu thức A.",
+    "images": 0
+  },
+  {
+    "index": 162,
+    "tag": "p",
+    "text": "b/ Rút gọn A.",
+    "images": 0
+  },
+  {
+    "index": 163,
+    "tag": "p",
+    "text": "c/Tính giá trị của biểu thức A khi .",
+    "images": 1
+  },
+  {
+    "index": 164,
+    "tag": "p",
+    "text": "Câu 3: (0,5 điểm). Toán thực tế .",
+    "images": 0
+  },
+  {
+    "index": 165,
+    "tag": "table",
+    "text": "Một chiếc thang đặt dựa vào bức tường, biết chân thang cách tường 6m, bức tường cao 8m (như hình vẽ). Hỏi chiếc thang dài bao nhiêu mét? Biết rằng tường được xây vuông góc với mặt đất.",
+    "images": 1
+  },
+  {
+    "index": 166,
+    "tag": "p",
+    "text": "Câu 4. (2,5 điểm). Cho tam giác ABC vuông tại A . Gọi D là trung điểm của BC. Kẻ DE vuông góc với AB tại E, DF vuông góc với AC tại F.",
+    "images": 0
+  },
+  {
+    "index": 167,
+    "tag": "p",
+    "text": "Chứng minh tứ giác AEDF là hình chữ nhật.",
+    "images": 0
+  },
+  {
+    "index": 168,
+    "tag": "p",
+    "text": "Tứ giác EDCF là hình gì? Vì sao?",
+    "images": 0
+  },
+  {
+    "index": 169,
+    "tag": "p",
+    "text": "c) Trên tia DF lấy điểm H sao cho F là trung điểm của DH. Chứng minh tứ giác ADCH là hình thoi.",
+    "images": 0
+  },
+  {
+    "index": 170,
+    "tag": "p",
+    "text": "Câu 5. (0,5 điểm) Cho a; b; c đôi một khác nhau.",
+    "images": 0
+  },
+  {
+    "index": 171,
+    "tag": "p",
+    "text": "Chứng minh rằng giá trị của biểu thức Q không phụ thuộc vào a, b, c.",
+    "images": 0
+  },
+  {
+    "index": 172,
+    "tag": "p",
+    "text": "",
+    "images": 1
+  },
+  {
+    "index": 173,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 174,
+    "tag": "p",
+    "text": "------ HẾT ------",
+    "images": 0
+  },
+  {
+    "index": 175,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 176,
+    "tag": "p",
+    "text": "ĐÁP ÁN VÀ BIỂU ĐIỂM ĐỀ 3",
+    "images": 0
+  },
+  {
+    "index": 177,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 178,
+    "tag": "p",
+    "text": "I. PHẦN TRẮC NGHIỆM (3 điểm).",
+    "images": 0
+  },
+  {
+    "index": 179,
+    "tag": "table",
+    "text": "Câu 1 2 3 4 5 6 7 8 9 10 11 12 Đáp án B B D D C B A A C C B B",
+    "images": 0
+  },
+  {
+    "index": 180,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 181,
+    "tag": "p",
+    "text": "II. PHẦN TỰ LUẬN (7 điểm)",
+    "images": 0
+  },
+  {
+    "index": 182,
+    "tag": "table",
+    "text": "Bài Hướng dẫn Điểm Câu 1 (2 điểm) a) 0,5 b) 0,5 0,25 c) 0,25 0,25 0,25 Câu 2 (1,5 điểm) Biểu thức a) ĐKXĐ 0,25 b) 0,25 0,25 0,25 c) 0,25 0,25 Câu 3: (0,5 điểm) Toán thực tế . Tam giác ABC vuông tại A nên ta có: BC 2 = AB 2 + AC 2 (Định lí Phythagore) BC 2 = 6 2 + 8 2 BC = 1 0 Vậy chiều dài thang là 10m. 0,25 0,25 Câu 4 (2,5 điểm) Vẽ hình đúng đến câu a 0,25 Tứ giác AE D F có: suy ra AEDF là hình chữ nhật 0,25 0,25 0,25 0,25 -Chứng minh được ED = CF -Chứng minh được E D // CF -Suy ra được: Tứ giác EFCD là hình bình hành. 0,25 0,25 0,25 – Chỉ ra tại F (gt), F là trung điểm của DH => A C là trung trực của DH => A D = A H ; CD = CH (1) -Tam giác vuông tại A có A D là trung tuyến => A D = D B = D C (2) - Từ (1) & (2) suy ra A D = A H = CD = CH - Suy ra được tứ giác A DCH là hình thoi. 0,25 0,25 Câu 4 (0,5 điểm) Vậy giá trị của biểu thức Q không phụ thuộc vào a, b, c 0,25 0,25",
+    "images": 20
+  },
+  {
+    "index": 183,
+    "tag": "p",
+    "text": "Ghi chú: HS làm cách khác đúng cho điểm tương đương.",
+    "images": 0
+  },
+  {
+    "index": 184,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 185,
+    "tag": "p",
+    "text": "GV RA ĐỀ TỔ TRƯỞNG DUYỆT KT. HIỆU TRƯỞNG",
+    "images": 0
+  },
+  {
+    "index": 186,
+    "tag": "p",
+    "text": "PHÓ HIỆU TRƯỞNG",
+    "images": 0
+  },
+  {
+    "index": 187,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 188,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 189,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 190,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 191,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 192,
+    "tag": "p",
+    "text": "Hoàng Thị Huyền Phạm Anh Tú Nguyễn Thị Song Đăng",
+    "images": 0
+  },
+  {
+    "index": 193,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 194,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 195,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 196,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 197,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 198,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 199,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 200,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 201,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 202,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 203,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 204,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  },
+  {
+    "index": 205,
+    "tag": "p",
+    "text": "",
+    "images": 0
+  }
+]
