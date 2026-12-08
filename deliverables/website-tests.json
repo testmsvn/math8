@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checks": [
+    "Thi thử: nhập tên, bắt đầu/hủy, LaTeX, lưu bài, đánh dấu, chuyển câu, khôi phục đồng hồ, xác nhận nộp, khóa bài, xuất JSON",
+    "Ôn luyện: phản hồi từng câu, sửa đáp án, trắc nghiệm, đúng/sai đủ 4 ý, trả lời ngắn, ảnh gốc/phóng to ngoại tuyến",
+    "Hết giờ: tự nộp và đóng hộp xác nhận, giữ nguyên câu trả lời",
+    "Tải lại bài quá hạn: tự nộp ngay, không đặt lại đồng hồ",
+    "Điện thoại 390px: không tràn ngang, điều hướng và điền khuyết hoạt động",
+    "Render toàn bộ 372 câu/bài của 28 đề, không lỗi JavaScript",
+    "Không có yêu cầu mạng; chạy trực tiếp qua file:// với mạng bị tắt",
+    "Trình duyệt chặn lưu trữ: báo rõ, vẫn làm bài và có thể xuất bản sao"
+  ]
+}
